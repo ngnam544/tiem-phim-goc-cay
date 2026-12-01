@@ -322,25 +322,13 @@
     </header>
 
     <nav class="tabs" role="tablist">
-      <button class="tab-btn active" data-tab="movies">🎬 Kho Phim</button>
+      <button class="tab-btn active" data-tab="donate">☕ Ủng Hộ</button>
       <button class="tab-btn" data-tab="shopee">🛒 Đồ Cày Phim</button>
-      <button class="tab-btn" data-tab="donate">☕ Ủng Hộ</button>
+      <button class="tab-btn" data-tab="movies">🎬 Kho Phim</button>
     </nav>
 
-    <!-- TAB 1: KHO PHIM -->
-    <section id="panel-movies" class="panel active">
-      <input type="text" id="epSearch" class="search-box" placeholder="🔍 Tìm tên tập phim..." />
-      <div class="pills" id="catPills"></div>
-      <div class="ep-list" id="epList"></div>
-    </section>
-
-    <!-- TAB 2: GIỎ HÀNG SHOPEE -->
-    <section id="panel-shopee" class="panel">
-      <div class="shop-grid" id="shopGrid"></div>
-    </section>
-
-    <!-- TAB 3: DONATE VIETQR -->
-    <section id="panel-donate" class="panel">
+    <!-- TAB 1 (DEFAULT): DONATE VIETQR -->
+    <section id="panel-donate" class="panel active">
       <div class="donate-card">
         <div class="donate-heading">☕ Mời Gốc Cây Ly Trà Đá</div>
         <p class="donate-sub">Tiếp thêm động lực để Gốc Cây lồng tiếng ra tập mới mỗi ngày nhé!</p>
@@ -355,13 +343,25 @@
         </div>
         <div class="bank-box">
           <div>
-            <div style="color:var(--muted);font-size:12px;" id="bankLabel">MB Bank</div>
-            <div style="font-weight:800;font-size:15px;letter-spacing:0.5px;" id="accNum">0123456789</div>
-            <div style="font-size:12px;color:var(--gold);" id="accName">TIEM PHIM GOC CAY</div>
+            <div style="color:var(--muted);font-size:12px;" id="bankLabel">Timo (BVBank)</div>
+            <div style="font-weight:800;font-size:15px;letter-spacing:0.5px;" id="accNum">9021367811087</div>
+            <div style="font-size:12px;color:var(--gold);" id="accName">NGUYEN NGOC NAM</div>
           </div>
           <button class="copy-btn" id="copyBtn">Copy STK</button>
         </div>
       </div>
+    </section>
+
+    <!-- TAB 2: GIỎ HÀNG SHOPEE -->
+    <section id="panel-shopee" class="panel">
+      <div class="shop-grid" id="shopGrid"></div>
+    </section>
+
+    <!-- TAB 3: KHO PHIM -->
+    <section id="panel-movies" class="panel">
+      <input type="text" id="epSearch" class="search-box" placeholder="🔍 Tìm tên tập phim..." />
+      <div class="pills" id="catPills"></div>
+      <div class="ep-list" id="epList"></div>
     </section>
 
     <footer>© 2026 Tiệm Phim Gốc Cây • Made with ☕</footer>
