@@ -27,6 +27,7 @@
       --radius: 16px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    html { color-scheme: dark; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background:
@@ -154,8 +155,9 @@
       border: none;
       color: var(--muted);
       font-weight: 700;
-      font-size: 13px;
-      padding: 10px 6px;
+      font-size: 12.2px;
+      white-space: nowrap;
+      padding: 10px 4px;
       border-radius: 10px;
       cursor: pointer;
       transition: all 0.18s ease;
@@ -196,7 +198,7 @@
     }
     .ch-strip::-webkit-scrollbar { display: none; }
     .ch-card {
-      flex: 0 0 124px;
+      flex: 0 0 136px;
       background: var(--surface);
       border: 1.5px solid var(--border-soft);
       border-radius: 15px;
@@ -252,6 +254,7 @@
       background: rgba(56, 189, 248, 0.12);
       padding: 2px 7px;
       border-radius: 999px;
+      white-space: nowrap;
     }
 
     /* Active Channel Spotlight Banner */
