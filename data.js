@@ -1,13 +1,13 @@
 // =========================================================================
 // VŨ TRỤ PHIM TÀU — TỰ ĐỘNG ĐỒNG BỘ TỪ 5 PAGE FACEBOOK (sync_universe_lp.py)
-// Updated: 06/12/2026 23:54 GMT+7
+// Updated: 07/12/2026 02:27 GMT+7
 // =========================================================================
 
 window.SITE_CONFIG = {
   "brandName": "Vũ Trụ Phim Tàu",
   "tagline": "Kho hoạt hình Trung Quốc lồng tiếng & vietsub từ 5 kênh — Ra 15 tập mới mỗi ngày!",
   "lpUrl": "https://tiemphimgoccay.vercel.app",
-  "updatedAt": "06/12/2026 23:54 GMT+7",
+  "updatedAt": "07/12/2026 02:27 GMT+7",
   "donate": {
     "bankCode": "TIMO",
     "bankName": "Timo (BVBank)",
@@ -61,8 +61,8 @@ window.SITE_CONFIG = {
       "id": "xechill",
       "name": "Góc Cổ Trang 3D",
       "shortName": "Cổ Trang",
-      "series": "Hoạt Hình Cổ Trang Hài Ngọt",
-      "genre": "Cổ Trang",
+      "series": "Mạnh Bà Thức Tỉnh (Full Dọc 9:16 3D)",
+      "genre": "Cổ Trang 3D",
       "schedule": "13:30 • 19:30 • 22:30",
       "avatar": "./assets/ch_xechill.jpg",
       "fbUrl": "https://www.facebook.com/1528202947041414"
@@ -328,6 +328,16 @@ window.SITE_CONFIG = {
       "status": "published",
       "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1421232163133137/"
+    },
+    {
+      "channel": "xechill",
+      "epNum": 1,
+      "ep": "Tập 01",
+      "title": "Mạnh Bà Thức Tỉnh: Chờ 300 năm bên cầu Nại Hà, cuối cùng cũng gặp lại kẻ phụ tình!",
+      "duration": "02:28",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1528202947041414"
     },
     {
       "channel": "goccay",
