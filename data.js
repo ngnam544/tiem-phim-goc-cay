@@ -1,127 +1,563 @@
 // =========================================================================
-// CẤU HÌNH TRANG TIỆM PHIM GỐC CÂY — BẠN CHỈ CẦN SỬA FILE NÀY LÀ XONG!
+// VŨ TRỤ PHIM TÀU — TỰ ĐỘNG ĐỒNG BỘ TỪ 5 PAGE FACEBOOK (sync_universe_lp.py)
+// Updated: 06/12/2026 23:51 GMT+7
 // =========================================================================
 
 window.SITE_CONFIG = {
-  brandName: "Tiệm Phim Gốc Cây",
-  handle: "@tiemphimgoccay55",
-  tagline: "Ghé gốc cây cày hoạt hình ngắn vietsub & lồng tiếng cực cuốn mỗi ngày",
-  facebookUrl: "https://www.facebook.com/tiemphimgoccay55/",
-
-  // 1. THÔNG TIN DONATE (Điền mã ngân hàng chuẩn VietQR: MB, VCB, TCB, ACB, TPB, BIDV, VPB, MOMO...)
-  donate: {
-    bankCode: "TIMO",               // Timo by BVBank (BIN 963388)
-    bankName: "Timo (BVBank)",
-    accountNumber: "9021367811087",
-    accountName: "NGUYEN NGOC NAM",
-    defaultNote: "Moi Goc Cay ly tra da",
-    momoPhone: "",
+  "brandName": "Vũ Trụ Phim Tàu",
+  "tagline": "Kho hoạt hình Trung Quốc lồng tiếng & vietsub từ 5 kênh — Ra 15 tập mới mỗi ngày!",
+  "lpUrl": "https://tiemphimgoccay.vercel.app",
+  "updatedAt": "06/12/2026 23:51 GMT+7",
+  "donate": {
+    "bankCode": "TIMO",
+    "bankName": "Timo (BVBank)",
+    "accountNumber": "9021367811087",
+    "accountName": "NGUYEN NGOC NAM",
+    "defaultNote": "Ung ho Vu Tru Phim Tau",
+    "momoPhone": ""
   },
-
-  // 2. GIỎ HÀNG SHOPEE AFFILIATE (Thay link s.shopee.vn/... và ảnh sản phẩm của bạn)
-  shopeeItems: [
+  "channels": [
     {
-      title: "Combo Bỏng Ngô Bơ Caramel Cày Phim Đêm (Hũ lớn)",
-      price: "49.000đ",
-      tag: "Best Seller",
-      img: "https://images.unsplash.com/photo-1578849278619-e73505e9610f?auto=format&fit=crop&w=500&q=80",
-      url: "https://shopee.vn/", // <-- Dán link Aff s.shopee.vn/... vào đây
+      "id": "goccay",
+      "name": "Tiệm Phim Gốc Cây",
+      "shortName": "Gốc Cây",
+      "series": "Trường Học Thần Tiên • Gia Cát Cửu Cửu",
+      "genre": "Huyền Huyễn",
+      "schedule": "11:30 • 17:30 • 20:30",
+      "avatar": "./assets/ch_goccay.jpg",
+      "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
     },
     {
-      title: "Giá Đỡ Điện Thoại Kẹp Đầu Giường Xoay 360°",
-      price: "65.000đ",
-      tag: "Cày Phim Đã",
-      img: "https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=500&q=80",
-      url: "https://shopee.vn/", // <-- Dán link Aff s.shopee.vn/... vào đây
+      "id": "nhu",
+      "name": "Trạm Drama Hoạt Hình",
+      "shortName": "Trạm Drama",
+      "series": "Cẩu Ca Jack Su (Full Dọc 9:16)",
+      "genre": "Drama 9:16",
+      "schedule": "12:00 • 18:00 • 21:00",
+      "avatar": "./assets/ch_nhu.jpg",
+      "fbUrl": "https://www.facebook.com/683605718170621"
     },
     {
-      title: "Tai Nghe Bluetooth Chống Ồn Đeo Nằm Không Đau Tai",
-      price: "149.000đ",
-      tag: "Deal Xtra",
-      img: "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=500&q=80",
-      url: "https://shopee.vn/", // <-- Dán link Aff s.shopee.vn/... vào đây
+      "id": "goctro",
+      "name": "Lớp Học Bất Ổn 3D",
+      "shortName": "Lớp Học 3D",
+      "series": "Trà A Nhị Trung 3D",
+      "genre": "Hài 3D",
+      "schedule": "12:30 • 18:30 • 21:30",
+      "avatar": "./assets/ch_goctro.jpg",
+      "fbUrl": "https://www.facebook.com/1496557503546625"
     },
     {
-      title: "Khô Gà Lá Chanh Siêu Giòn 500g Ăn Vặt Xả Stress",
-      price: "79.000đ",
-      tag: "Hot",
-      img: "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=500&q=80",
-      url: "https://shopee.vn/", // <-- Dán link Aff s.shopee.vn/... vào đây
+      "id": "boss",
+      "name": "Thánh Ăn Hoạt Hình",
+      "shortName": "Thánh Ăn",
+      "series": "Ngài Bất Bạch Ngật",
+      "genre": "Ẩm Thực",
+      "schedule": "13:00 • 19:00 • 22:00",
+      "avatar": "./assets/ch_boss.jpg",
+      "fbUrl": "https://www.facebook.com/1521645491023003"
     },
+    {
+      "id": "xechill",
+      "name": "Góc Cổ Trang 3D",
+      "shortName": "Cổ Trang",
+      "series": "Hoạt Hình Cổ Trang Hài Ngọt",
+      "genre": "Cổ Trang",
+      "schedule": "13:30 • 19:30 • 22:30",
+      "avatar": "./assets/ch_xechill.jpg",
+      "fbUrl": "https://www.facebook.com/1528202947041414"
+    }
   ],
-
-  // 3. DANH MỤC PHIM ĐÃ ĐĂNG (Mỗi khi đăng xong 1 tập trên FB, dán link bài viết vào trường fbUrl)
-  categories: ["Tất cả", "Siêu Năng Lực", "Phó Bản Người Giả", "Học Đường Hài"],
-  episodes: [
+  "shopeeItems": [
     {
-      ep: "Tập 01",
-      title: "Chạm gì biến nấy! Mèo máy truy sát & cú lật kèo hành tây - bỏng ngô",
-      category: "Siêu Năng Lực",
-      duration: "02:02",
-      fbUrl: "https://www.facebook.com/tiemphimgoccay55/", // <-- Dán link video FB sau khi đăng
+      "title": "Combo Bỏng Ngô Bơ Caramel Cày Phim Đêm (Hũ lớn)",
+      "price": "49.000đ",
+      "tag": "Best Seller",
+      "img": "https://images.unsplash.com/photo-1578849278619-e73505e9610f?auto=format&fit=crop&w=500&q=80",
+      "url": "https://shopee.vn/"
     },
     {
-      ep: "Tập 02",
-      title: "Đếm ngược bị mèo điên truy sát! Sinh tồn bằng siêu năng lực Ghép-3",
-      category: "Siêu Năng Lực",
-      duration: "01:32",
-      fbUrl: "https://www.facebook.com/tiemphimgoccay55/",
+      "title": "Giá Đỡ Điện Thoại Kẹp Đầu Giường Xoay 360°",
+      "price": "65.000đ",
+      "tag": "Cày Phim Đã",
+      "img": "https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=500&q=80",
+      "url": "https://shopee.vn/"
     },
     {
-      ep: "Tập 03",
-      title: "Đại chiến bảo tàng! Mèo điên chặn hết đường lui",
-      category: "Siêu Năng Lực",
-      duration: "01:24",
-      fbUrl: "https://www.facebook.com/tiemphimgoccay55/",
+      "title": "Tai Nghe Bluetooth Chống Ồn Đeo Nằm Không Đau Tai",
+      "price": "149.000đ",
+      "tag": "Deal Xtra",
+      "img": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=500&q=80",
+      "url": "https://shopee.vn/"
     },
     {
-      ep: "Tập 04",
-      title: "Bài test Người Giả! Không biết mấy câu này là bay màu ngay",
-      category: "Phó Bản Người Giả",
-      duration: "01:08",
-      fbUrl: "https://www.facebook.com/tiemphimgoccay55/",
-    },
-    {
-      ep: "Tập 05",
-      title: "Kỳ thi sinh tử liên hoàn! Bạn trụ được tới ải thứ mấy?",
-      category: "Học Đường Hài",
-      duration: "01:07",
-      fbUrl: "https://www.facebook.com/tiemphimgoccay55/",
-    },
-    {
-      ep: "Tập 06",
-      title: "Chạy ngay! Trường học bất ngờ biến thành mật thất thử thách",
-      category: "Học Đường Hài",
-      duration: "01:05",
-      fbUrl: "https://www.facebook.com/tiemphimgoccay55/",
-    },
-    {
-      ep: "Tập 07",
-      title: "Lọt vào phó bản lớp học Người Giả, trả lời sai 1 câu là biến mất",
-      category: "Phó Bản Người Giả",
-      duration: "00:53",
-      fbUrl: "https://www.facebook.com/tiemphimgoccay55/",
-    },
-    {
-      ep: "Tập 08",
-      title: "Căng tin trường học hóa phó bản Người Giả cực căng",
-      category: "Phó Bản Người Giả",
-      duration: "00:52",
-      fbUrl: "https://www.facebook.com/tiemphimgoccay55/",
-    },
-    {
-      ep: "Tập 09",
-      title: "Khi bạn phải chạy trốn sinh tử cùng hội lớp phó các môn học",
-      category: "Học Đường Hài",
-      duration: "00:55",
-      fbUrl: "https://www.facebook.com/tiemphimgoccay55/",
-    },
-    {
-      ep: "Tập 10",
-      title: "Người Giả đột nhập lớp học! Chiêu nhận diện bạn học giả cực tỉnh",
-      category: "Phó Bản Người Giả",
-      duration: "00:40",
-      fbUrl: "https://www.facebook.com/tiemphimgoccay55/",
-    },
+      "title": "Khô Gà Lá Chanh Siêu Giòn 500g Ăn Vặt Xả Stress",
+      "price": "79.000đ",
+      "tag": "Hot",
+      "img": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=500&q=80",
+      "url": "https://shopee.vn/"
+    }
   ],
+  "episodes": [
+    {
+      "channel": "xechill",
+      "epNum": 3,
+      "ep": "Tập 03",
+      "title": "Đi đo thân nhiệt mà diễn sâu như sắp hy sinh vì nhau, và pha chốt hạ không ai ngờ tới!",
+      "duration": "01:21",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1837588734055058/"
+    },
+    {
+      "channel": "boss",
+      "epNum": 3,
+      "ep": "Tập 03",
+      "title": "\"Bào ngư bản bình dân\": Sinh vật hóa thạch sống 400 triệu năm nhất quyết không chịu tiến hóa!",
+      "duration": "01:06",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1604522665032153/"
+    },
+    {
+      "channel": "goctro",
+      "epNum": 3,
+      "ep": "Tập 03",
+      "title": "Khoảnh khắc ê chề nhất đời học sinh: Đi nhà tắm hơi công cộng gặp ngay thầy chủ nhiệm!",
+      "duration": "00:42",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/41850056677926320/"
+    },
+    {
+      "channel": "nhu",
+      "epNum": 3,
+      "ep": "Tập 03",
+      "title": "Đi du lịch gặp ngay cậu bạn thân khác giới thích ra vẻ, xem Cẩu Ca xử lý ngọt xớt!",
+      "duration": "01:00",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1537797454837716/"
+    },
+    {
+      "channel": "goccay",
+      "epNum": 13,
+      "ep": "Tập 13",
+      "title": "Bị mách mang cả kho đồ ăn vặt vào lớp, lên phòng Hiệu Trưởng và cú quay xe cực khét!",
+      "duration": "00:50",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1470251954529977/"
+    },
+    {
+      "channel": "boss",
+      "epNum": 2,
+      "ep": "Tập 02",
+      "title": "Bạn có biết tại sao Alibaba lại đọc \"Vừng ơi mở ra\" mà không phải hạt đậu hay hạt ngô?",
+      "duration": "00:54",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/2377621186368251/"
+    },
+    {
+      "channel": "goctro",
+      "epNum": 2,
+      "ep": "Tập 02",
+      "title": "Cả hội con trai thi nhau ra chiêu dỗ bạn nữ khóc và cái kết cười ra nước mắt!",
+      "duration": "01:02",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/2039417800109452/"
+    },
+    {
+      "channel": "nhu",
+      "epNum": 2,
+      "ep": "Tập 02",
+      "title": "Nhân viên bán hàng mỉa mai khách là hạ đẳng, ai ngờ đó chính là Chủ tịch tập đoàn!",
+      "duration": "01:09",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1193380230029843/"
+    },
+    {
+      "channel": "goccay",
+      "epNum": 12,
+      "ep": "Tập 12",
+      "title": "Trải nghiệm làm shipper order hộ ở lớp Thần Tiên: Được tặng hẳn bảo bối Long Cung!",
+      "duration": "00:40",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/2031340574208959/"
+    },
+    {
+      "channel": "xechill",
+      "epNum": 1,
+      "ep": "Tập 01",
+      "title": "Chị em học ngay tuyệt chiêu trị mấy ông hay chê bai con gái của Tiểu Linh Đang!",
+      "duration": "00:50",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/2410167859721102/"
+    },
+    {
+      "channel": "boss",
+      "epNum": 1,
+      "ep": "Tập 01",
+      "title": "Kiến thức mong bạn không bao giờ phải dùng: Xử lý thế nào khi ăn bị nghẹn hóc dị vật?",
+      "duration": "00:53",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1180673908151231/"
+    },
+    {
+      "channel": "goctro",
+      "epNum": 1,
+      "ep": "Tập 01",
+      "title": "Khi thầy gọi lên giảng bài mà diễn y chang streamer livestream chốt đơn: 3-2-1 lên link!",
+      "duration": "01:14",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/2390358434834280/"
+    },
+    {
+      "channel": "nhu",
+      "epNum": 1,
+      "ep": "Tập 01",
+      "title": "Mẹ chồng dắt thanh mai trúc mã trà xanh về nhà và pha vả mặt đỉnh cao của Cẩu Ca!",
+      "duration": "01:05",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/2104142356935983/"
+    },
+    {
+      "channel": "goccay",
+      "epNum": 11,
+      "ep": "Tập 11",
+      "title": "Khổ hình loài người khiến thần tiên cấp max cũng phải quỳ gối xin tha!",
+      "duration": "00:29",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1627995591860498/"
+    },
+    {
+      "channel": "goccay",
+      "epNum": 10,
+      "ep": "Tập 10",
+      "title": "Người Giả đột nhập lớp học! Chiêu nhận diện anh em thật cực tỉnh",
+      "duration": "00:45",
+      "status": "published",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/reel/1156552730497681/"
+    },
+    {
+      "channel": "goccay",
+      "epNum": 9,
+      "ep": "Tập 09",
+      "title": "Khi bạn phải chạy trốn sinh tử cùng hội lớp phó Sử - Văn - Lý",
+      "duration": "00:58",
+      "status": "published",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/reel/1166277295883585/"
+    },
+    {
+      "channel": "goccay",
+      "epNum": 8,
+      "ep": "Tập 08",
+      "title": "Căng tin trường học hóa phó bản Người Giả cực căng",
+      "duration": "00:55",
+      "status": "published",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/reel/997567806310611/"
+    },
+    {
+      "channel": "goccay",
+      "epNum": 7,
+      "ep": "Tập 07",
+      "title": "Lọt vào phó bản lớp học Người Giả, trả lời sai 1 câu là biến mất",
+      "duration": "00:57",
+      "status": "published",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/reel/1145112911735474/"
+    },
+    {
+      "channel": "goccay",
+      "epNum": 6,
+      "ep": "Tập 06",
+      "title": "Chạy ngay! Trường học bất ngờ biến thành mật thất thử thách",
+      "duration": "01:08",
+      "status": "published",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/reel/2358225798275265/"
+    },
+    {
+      "channel": "goccay",
+      "epNum": 5,
+      "ep": "Tập 05",
+      "title": "Kỳ thi sinh tử liên hoàn! Bạn trụ được tới ải thứ mấy?",
+      "duration": "01:11",
+      "status": "published",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/reel/1509362451007335/"
+    },
+    {
+      "channel": "goccay",
+      "epNum": 3,
+      "ep": "Tập 03",
+      "title": "Đại chiến bảo tàng hóa thạch! Mèo điên chặn hết đường lui",
+      "duration": "01:27",
+      "status": "published",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/reel/2266635047226579/"
+    },
+    {
+      "channel": "goccay",
+      "epNum": 2,
+      "ep": "Tập 02",
+      "title": "Đếm ngược bị mèo điên truy sát! Sinh tồn bằng siêu năng lực Ghép-3",
+      "duration": "01:36",
+      "status": "published",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/reel/2053595991969212/"
+    },
+    {
+      "channel": "goccay",
+      "epNum": 1,
+      "ep": "Tập 01",
+      "title": "Chạm gì biến nấy! Mèo máy truy sát & cú lật kèo hành tây - bỏng ngô",
+      "duration": "02:02",
+      "status": "published",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/reel/1421232163133137/"
+    },
+    {
+      "channel": "goccay",
+      "epNum": 4,
+      "ep": "Tập 04",
+      "title": "Bài test Người Giả trong lớp học! Trả lời sai 1 trend là lộ nguyên hình ngay",
+      "duration": "01:04",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
+    },
+    {
+      "channel": "nhu",
+      "epNum": 4,
+      "ep": "Tập 04",
+      "title": "Gã đồng nghiệp định học mót chiêu mua cà phê lấy lòng chủ tịch, nhận cái kết đi Châu Phi!",
+      "duration": "01:18",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/683605718170621"
+    },
+    {
+      "channel": "goctro",
+      "epNum": 4,
+      "ep": "Tập 04",
+      "title": "Cậu bạn sụt sùi kể chuyện chia tay \"người ấy\" gắn bó 3 năm và cú lật kèo kinh hoàng!",
+      "duration": "01:07",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1496557503546625"
+    },
+    {
+      "channel": "boss",
+      "epNum": 4,
+      "ep": "Tập 04",
+      "title": "Mua tôm nõn cá basa đông lạnh về rã đông teo tóp còn một nhúm? Xem ngay sự thật phía sau!",
+      "duration": "01:11",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1521645491023003"
+    },
+    {
+      "channel": "xechill",
+      "epNum": 4,
+      "ep": "Tập 04",
+      "title": "Ác mộng về quê gặp họ hàng vai vế cao: Ông cụ râu bạc 90 tuổi hóa ra là... cháu ngoại?!",
+      "duration": "00:46",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1528202947041414"
+    },
+    {
+      "channel": "nhu",
+      "epNum": 5,
+      "ep": "Tập 05",
+      "title": "Cô em họ giả vờ tăng ca, giả vờ trẹo chân đòi anh họ đưa về và chiêu phản đòn khét lẹt của Hỏa Hỏa!",
+      "duration": "01:14",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/683605718170621"
+    },
+    {
+      "channel": "goctro",
+      "epNum": 5,
+      "ep": "Tập 05",
+      "title": "Một đứa dám giảng, một đứa dám nghe — và câu phán chí mạng của học bá lớp trưởng!",
+      "duration": "00:38",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1496557503546625"
+    },
+    {
+      "channel": "boss",
+      "epNum": 5,
+      "ep": "Tập 05",
+      "title": "Sự thật gây sốc: Cây chuối cao 4-5 mét thực chất là thực vật thân thảo (cỏ) khổng lồ!",
+      "duration": "01:21",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1521645491023003"
+    },
+    {
+      "channel": "nhu",
+      "epNum": 6,
+      "ep": "Tập 06",
+      "title": "Đưa bạn trai tổng tài về quê ăn Tết, bà nội tưởng thợ sửa nhà kính bắt thay đồ lao động!",
+      "duration": "01:15",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/683605718170621"
+    },
+    {
+      "channel": "goctro",
+      "epNum": 6,
+      "ep": "Tập 06",
+      "title": "Khoảnh khắc tình anh em chấm hết: Thầy gọi xung phong lên bảng và bàn tay phản bội!",
+      "duration": "00:25",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1496557503546625"
+    },
+    {
+      "channel": "boss",
+      "epNum": 6,
+      "ep": "Tập 06",
+      "title": "Đậu cô ve, đậu que hay đậu bốn mùa? Sự thật hài hước vì sao nó bị gọi là \"đậu non\"!",
+      "duration": "01:10",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1521645491023003"
+    },
+    {
+      "channel": "nhu",
+      "epNum": 7,
+      "ep": "Tập 07",
+      "title": "Đàn ông chê phụ nữ hám tiền? Nghe Cẩu Ca phản pháo 60 giây khiến cả mạng vỗ tay rần rần!",
+      "duration": "01:24",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/683605718170621"
+    },
+    {
+      "channel": "goctro",
+      "epNum": 7,
+      "ep": "Tập 07",
+      "title": "100% ai cũng từng gặp: Hí hửng khoe clip cười bể bụng mà mặt đứa bạn lạnh tanh!",
+      "duration": "00:31",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1496557503546625"
+    },
+    {
+      "channel": "boss",
+      "epNum": 7,
+      "ep": "Tập 07",
+      "title": "Sự thật khoa học gây sốc: Tại sao ăn ngập thịt thỏ mỗi ngày vẫn bị suy kiệt vì thiếu chất?",
+      "duration": "01:16",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1521645491023003"
+    },
+    {
+      "channel": "nhu",
+      "epNum": 8,
+      "ep": "Tập 08",
+      "title": "Hỏa Hỏa tưởng Cẩu Ca yêu lâu hết quan tâm, ai ngờ anh âm thầm mua luôn công ty và chuyên cơ riêng!",
+      "duration": "00:58",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/683605718170621"
+    },
+    {
+      "channel": "goctro",
+      "epNum": 8,
+      "ep": "Tập 08",
+      "title": "Đang thả thính lãng mạn dưới trăng thì bị hội bạn thân nhảy vào phá đám cực gắt!",
+      "duration": "00:39",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1496557503546625"
+    },
+    {
+      "channel": "boss",
+      "epNum": 8,
+      "ep": "Tập 08",
+      "title": "Đuôi cá sấu hầm ăn có vị gì? Sự thật bất ngờ khiến dân sành ăn Quảng Đông mê mẩn!",
+      "duration": "01:05",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1521645491023003"
+    },
+    {
+      "channel": "nhu",
+      "epNum": 9,
+      "ep": "Tập 09",
+      "title": "Hỏa Hỏa đi ăn khuya bị gã say xỉn quấy rối và pha giải cứu mãn nhãn của Cẩu Ca!",
+      "duration": "01:12",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/683605718170621"
+    },
+    {
+      "channel": "boss",
+      "epNum": 9,
+      "ep": "Tập 09",
+      "title": "Giai thoại món Vịt Xào Tiết trứ danh: Từ pha lỡ tay run cầm cập tới đặc sản tiến vua!",
+      "duration": "01:14",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1521645491023003"
+    },
+    {
+      "channel": "goccay",
+      "epNum": 14,
+      "ep": "Tập 14",
+      "title": "Lộ diện phần thưởng cuối kỳ trường Thần Tiên: Hạng 1 đỉnh hơn cả Kim Đan 500 năm?!",
+      "duration": "00:52",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
+    },
+    {
+      "channel": "goccay",
+      "epNum": 15,
+      "ep": "Tập 15",
+      "title": "Học sinh mới giả vờ trà xanh vu oan Tiểu Đậu giữa lớp và màn bảo kê cực gắt của dàn Thần Tiên!",
+      "duration": "01:08",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
+    },
+    {
+      "channel": "goccay",
+      "epNum": 16,
+      "ep": "Tập 16",
+      "title": "Phó bản Người Giả: Bắt bài 3 kẻ giả mạo nhờ quy tắc ngầm của dân chơi xếp hạt!",
+      "duration": "00:47",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
+    },
+    {
+      "channel": "goccay",
+      "epNum": 17,
+      "ep": "Tập 17",
+      "title": "Thèm trà sữa mà cả lớp Thần Tiên ép Bò Thần vắt sữa tươi phục vụ tận nơi!",
+      "duration": "00:53",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
+    }
+  ]
 };

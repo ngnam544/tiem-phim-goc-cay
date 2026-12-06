@@ -3,145 +3,312 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Tiệm Phim Gốc Cây — Kho Hoạt Hình, Đồ Cày Phim & Donate</title>
-  <meta name="description" content="Ghé Tiệm Phim Gốc Cây cày hoạt hình ngắn vietsub & lồng tiếng cực cuốn mỗi ngày, săn đồ ăn vặt Shopee và ủng hộ Gốc Cây!" />
-  <link rel="icon" type="image/png" href="./assets/avatar.png" />
+  <title>Vũ Trụ Phim Tàu — Kho Hoạt Hình Lồng Tiếng & Vietsub 5 Kênh</title>
+  <meta name="description" content="Vũ Trụ Phim Tàu — Tổng hợp đầy đủ các tập hoạt hình Trung Quốc lồng tiếng & vietsub từ 5 kênh Facebook cực cuốn mỗi ngày!" />
+  <meta property="og:title" content="Vũ Trụ Phim Tàu — Kho Hoạt Hình 5 Kênh Cập Nhật Mỗi Ngày" />
+  <meta property="og:description" content="Xem full tất cả các tập mới nhất từ 5 kênh: Tiệm Phim Gốc Cây, Trạm Drama Hoạt Hình, Lớp Học Bất Ổn 3D, Thánh Ăn Hoạt Hình & Góc Cổ Trang 3D." />
+  <meta property="og:image" content="./assets/cover_goccay.jpg" />
+  <link rel="icon" type="image/jpeg" href="./assets/ch_goccay.jpg" />
   <style>
     :root {
-      --bg: #0b1320;
-      --surface: #132033;
-      --surface-2: #1a2c44;
-      --border: rgba(255, 222, 105, 0.16);
-      --gold: #ffde69;
+      --bg: #080c17;
+      --surface: #11192c;
+      --surface-2: #18233d;
+      --surface-3: #1f2e4f;
+      --border: rgba(250, 204, 21, 0.16);
+      --border-soft: rgba(148, 163, 184, 0.14);
+      --gold: #facc15;
       --amber: #f59e0b;
+      --crimson: #ef4444;
       --cyan: #38bdf8;
-      --text: #f1f5f9;
+      --emerald: #10b981;
+      --text: #f8fafc;
       --muted: #94a3b8;
       --radius: 16px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: radial-gradient(circle at top, #162942 0%, var(--bg) 55%);
+      background:
+        radial-gradient(circle at 20% 0%, rgba(239, 68, 68, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 85% 5%, rgba(250, 204, 21, 0.12) 0%, transparent 42%),
+        linear-gradient(180deg, #0d1528 0%, var(--bg) 52%);
       color: var(--text);
       min-height: 100vh;
       line-height: 1.45;
-      padding-bottom: 48px;
+      padding-bottom: 52px;
     }
-    .container { max-width: 520px; margin: 0 auto; padding: 0 14px; }
+    .container { max-width: 540px; margin: 0 auto; padding: 0 14px; }
 
-    /* Hero Banner */
+    /* Hero */
     .hero {
       position: relative;
-      border-radius: 0 0 24px 24px;
+      border-radius: 0 0 26px 26px;
       overflow: hidden;
-      background: var(--surface);
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
-      margin-bottom: 16px;
-    }
-    .hero-cover {
-      width: 100%;
-      height: 160px;
-      object-fit: cover;
-      display: block;
-      filter: brightness(0.92);
-    }
-    .hero-body {
-      padding: 0 16px 18px;
+      background: linear-gradient(155deg, #1b1126 0%, #111c33 58%, #0c1425 100%);
+      border: 1px solid var(--border);
+      border-top: none;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+      margin-bottom: 14px;
+      padding: 20px 16px 18px;
       text-align: center;
-      margin-top: -46px;
-      position: relative;
     }
-    .avatar {
-      width: 92px;
-      height: 92px;
-      border-radius: 50%;
-      border: 3px solid var(--gold);
-      box-shadow: 0 6px 20px rgba(0,0,0,0.6);
-      object-fit: cover;
-      background: #0b1320;
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url("./assets/cover_goccay.jpg") center/cover no-repeat;
+      opacity: 0.16;
+      filter: blur(2px) saturate(1.2);
+      pointer-events: none;
     }
-    .brand-title {
-      font-size: 22px;
-      font-weight: 800;
-      color: var(--gold);
-      margin-top: 8px;
-      letter-spacing: 0.2px;
-    }
-    .brand-handle { font-size: 13px; color: var(--cyan); font-weight: 600; margin-top: 2px; }
-    .brand-tagline { font-size: 13.5px; color: var(--muted); margin: 8px auto 14px; max-width: 380px; }
-    .fb-btn {
+    .hero-inner { position: relative; z-index: 1; }
+    .universe-pill {
       display: inline-flex;
       align-items: center;
-      justify-content: center;
-      gap: 8px;
-      background: linear-gradient(135deg, #1877f2, #0d5bd9);
-      color: #fff;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 14px;
-      padding: 10px 22px;
+      gap: 6px;
+      background: rgba(239, 68, 68, 0.18);
+      border: 1px solid rgba(248, 113, 113, 0.45);
+      color: #fecaca;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      padding: 4px 11px;
       border-radius: 999px;
-      box-shadow: 0 4px 14px rgba(24, 119, 242, 0.35);
-      transition: transform 0.15s ease;
+      margin-bottom: 12px;
     }
-    .fb-btn:active { transform: scale(0.97); }
+    .avatar-constellation {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .hero-ch-btn {
+      position: relative;
+      width: 56px;
+      height: 56px;
+      margin: 0 -5px;
+      border-radius: 50%;
+      border: 2.5px solid var(--gold);
+      background: #0b1220;
+      padding: 0;
+      cursor: pointer;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.55);
+      transition: transform 0.18s ease, z-index 0.18s ease;
+    }
+    .hero-ch-btn:nth-child(3) { width: 66px; height: 66px; z-index: 3; border-color: #fde047; }
+    .hero-ch-btn:nth-child(2), .hero-ch-btn:nth-child(4) { width: 60px; height: 60px; z-index: 2; }
+    .hero-ch-btn:hover, .hero-ch-btn:active { transform: translateY(-3px) scale(1.06); z-index: 5; }
+    .hero-ch-btn img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .brand-title {
+      font-size: 25px;
+      font-weight: 900;
+      background: linear-gradient(90deg, #fef08a 0%, #facc15 50%, #fb923c 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: 0.3px;
+    }
+    .brand-tagline {
+      font-size: 13px;
+      color: #cbd5e1;
+      margin: 6px auto 13px;
+      max-width: 410px;
+    }
+    .stats-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .stat-chip {
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid var(--border-soft);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #e2e8f0;
+    }
+    .stat-chip strong { color: var(--gold); }
 
     /* Sticky Tabs */
     .tabs {
       position: sticky;
       top: 8px;
-      z-index: 20;
+      z-index: 30;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 6px;
-      background: rgba(19, 32, 51, 0.92);
-      backdrop-filter: blur(12px);
+      background: rgba(14, 21, 38, 0.94);
+      backdrop-filter: blur(14px);
       padding: 6px;
-      border-radius: 14px;
+      border-radius: 15px;
       border: 1px solid var(--border);
-      margin-bottom: 16px;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+      margin-bottom: 14px;
+      box-shadow: 0 10px 26px rgba(0,0,0,0.45);
     }
     .tab-btn {
       background: transparent;
       border: none;
       color: var(--muted);
       font-weight: 700;
-      font-size: 13.5px;
+      font-size: 13px;
       padding: 10px 6px;
       border-radius: 10px;
       cursor: pointer;
-      transition: all 0.2s ease;
+      transition: all 0.18s ease;
     }
     .tab-btn.active {
       background: linear-gradient(135deg, var(--gold), var(--amber));
-      color: #0b1320;
-      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+      color: #090d18;
+      box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
     }
 
     .panel { display: none; animation: fadeIn 0.2s ease; }
     .panel.active { display: block; }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
 
-    /* Category Pills & Search */
+    /* Section Label */
+    .sec-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 8px;
+      padding: 0 2px;
+    }
+    .sec-label span:last-child { font-weight: 600; text-transform: none; color: var(--cyan); }
+
+    /* Channel Carousel */
+    .ch-strip {
+      display: flex;
+      gap: 9px;
+      overflow-x: auto;
+      padding: 2px 2px 10px;
+      margin-bottom: 10px;
+      scrollbar-width: none;
+    }
+    .ch-strip::-webkit-scrollbar { display: none; }
+    .ch-card {
+      flex: 0 0 124px;
+      background: var(--surface);
+      border: 1.5px solid var(--border-soft);
+      border-radius: 15px;
+      padding: 10px 8px 9px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+    }
+    .ch-card.active {
+      background: linear-gradient(160deg, rgba(250, 204, 21, 0.16), rgba(24, 35, 61, 0.96));
+      border-color: var(--gold);
+      box-shadow: 0 6px 18px rgba(250, 204, 21, 0.16);
+    }
+    .ch-card-av {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid rgba(255,255,255,0.2);
+      background: #0b1220;
+    }
+    .ch-card.active .ch-card-av { border-color: var(--gold); }
+    .ch-all-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      background: linear-gradient(135deg, #ef4444, #f59e0b);
+      border: 2px solid rgba(255,255,255,0.25);
+    }
+    .ch-card-name {
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1.25;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      min-height: 30px;
+    }
+    .ch-card-meta {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--cyan);
+      background: rgba(56, 189, 248, 0.12);
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    /* Active Channel Spotlight Banner */
+    .ch-banner {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 11px;
+      background: linear-gradient(135deg, rgba(24, 119, 242, 0.15), rgba(17, 25, 44, 0.95));
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      border-radius: 15px;
+      padding: 11px 12px;
+      margin-bottom: 12px;
+    }
+    .ch-banner.show { display: flex; }
+    .ch-banner-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .ch-banner-left img {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--gold);
+      flex: 0 0 auto;
+    }
+    .ch-banner-title { font-size: 14px; font-weight: 800; color: var(--gold); }
+    .ch-banner-sub { font-size: 11.5px; color: #cbd5e1; margin-top: 2px; }
+    .fb-mini-btn {
+      flex: 0 0 auto;
+      background: linear-gradient(135deg, #1877f2, #0d5bd9);
+      color: #fff;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 8px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(24, 119, 242, 0.35);
+    }
+
+    /* Search & Status Pills */
+    .search-row { display: flex; gap: 8px; margin-bottom: 9px; }
     .search-box {
-      width: 100%;
+      flex: 1;
       padding: 11px 14px;
       border-radius: 12px;
-      border: 1px solid var(--border);
+      border: 1px solid var(--border-soft);
       background: var(--surface);
       color: var(--text);
-      font-size: 14px;
-      margin-bottom: 10px;
+      font-size: 13.5px;
       outline: none;
     }
     .search-box:focus { border-color: var(--gold); }
     .pills {
       display: flex;
-      gap: 8px;
+      gap: 7px;
       overflow-x: auto;
-      padding-bottom: 8px;
+      padding-bottom: 6px;
       margin-bottom: 10px;
       scrollbar-width: none;
     }
@@ -149,63 +316,139 @@
     .pill {
       flex: 0 0 auto;
       background: var(--surface);
-      border: 1px solid var(--border);
+      border: 1px solid var(--border-soft);
       color: var(--muted);
-      font-size: 12.5px;
-      font-weight: 600;
-      padding: 6px 13px;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 12px;
       border-radius: 999px;
       cursor: pointer;
     }
-    .pill.active { background: var(--cyan); color: #0b1320; border-color: var(--cyan); }
+    .pill.active { background: var(--cyan); color: #080c17; border-color: var(--cyan); }
 
     /* Episode Cards */
-    .ep-list { display: flex; flex-direction: column; gap: 10px; }
+    .ep-list { display: flex; flex-direction: column; gap: 9px; }
     .ep-card {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 11px;
       background: var(--surface);
-      border: 1px solid var(--border);
+      border: 1px solid var(--border-soft);
       border-radius: var(--radius);
-      padding: 12px 14px;
+      padding: 12px 13px;
       text-decoration: none;
       color: var(--text);
       transition: border-color 0.15s ease, transform 0.15s ease;
     }
     .ep-card:active { transform: scale(0.985); border-color: var(--gold); }
-    .ep-meta { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+    .ep-card.upcoming { opacity: 0.84; border-style: dashed; }
+    .ep-body { min-width: 0; flex: 1; }
+    .ep-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin-bottom: 5px; }
+    .ep-ch-mini {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #e2e8f0;
+      background: rgba(255, 255, 255, 0.06);
+      padding: 2px 7px 2px 3px;
+      border-radius: 999px;
+    }
+    .ep-ch-mini img { width: 16px; height: 16px; border-radius: 50%; object-fit: cover; }
     .ep-badge {
-      background: rgba(255, 222, 105, 0.15);
+      background: rgba(250, 204, 21, 0.16);
       color: var(--gold);
       font-size: 11px;
       font-weight: 800;
-      padding: 2px 8px;
+      padding: 2px 7px;
       border-radius: 6px;
     }
-    .ep-cat { font-size: 11px; color: var(--cyan); font-weight: 600; }
+    .ep-status-new {
+      background: rgba(239, 68, 68, 0.22);
+      color: #fca5a5;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    .ep-status-soon {
+      background: rgba(148, 163, 184, 0.18);
+      color: #cbd5e1;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
     .ep-dur { font-size: 11px; color: var(--muted); }
-    .ep-title { font-size: 14px; font-weight: 700; line-height: 1.35; }
+    .ep-title {
+      font-size: 13.8px;
+      font-weight: 700;
+      line-height: 1.38;
+      color: #f8fafc;
+    }
     .play-chip {
       flex: 0 0 auto;
       width: 38px;
       height: 38px;
       border-radius: 50%;
-      background: rgba(56, 189, 248, 0.16);
-      color: var(--cyan);
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.25), rgba(24, 119, 242, 0.35));
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: #e0f2fe;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 15px;
+      font-size: 14px;
       font-weight: 800;
     }
+    .ep-card.upcoming .play-chip {
+      background: rgba(148, 163, 184, 0.14);
+      border-color: rgba(148, 163, 184, 0.3);
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* Quick Cross-Link Strip inside Movies */
+    .quick-cta {
+      margin-top: 16px;
+      background: linear-gradient(135deg, rgba(250, 204, 21, 0.12), rgba(239, 68, 68, 0.1));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 13px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .quick-cta-text { font-size: 12.5px; color: #e2e8f0; }
+    .quick-cta-text strong { color: var(--gold); display: block; font-size: 13.5px; margin-bottom: 2px; }
+    .quick-cta-btns { display: flex; gap: 6px; flex: 0 0 auto; }
+    .mini-cta {
+      border: none;
+      border-radius: 999px;
+      padding: 7px 11px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .mini-cta.gold { background: var(--gold); color: #090d18; }
+    .mini-cta.red { background: #ee4d2d; color: #fff; }
 
     /* Shopee Grid */
+    .shop-note {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 10px 13px;
+      font-size: 12.5px;
+      color: #cbd5e1;
+      margin-bottom: 12px;
+    }
     .shop-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
     .shop-card {
       background: var(--surface);
-      border: 1px solid var(--border);
+      border: 1px solid var(--border-soft);
       border-radius: var(--radius);
       overflow: hidden;
       text-decoration: none;
@@ -242,27 +485,27 @@
     }
     .donate-heading { font-size: 18px; font-weight: 800; color: var(--gold); }
     .donate-sub { font-size: 13px; color: var(--muted); margin: 6px 0 14px; }
-    .amount-row { display: flex; justify-content: center; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+    .amount-row { display: flex; justify-content: center; gap: 7px; margin-bottom: 14px; flex-wrap: wrap; }
     .amt-btn {
       background: var(--surface-2);
-      border: 1px solid var(--border);
+      border: 1px solid var(--border-soft);
       color: var(--text);
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 700;
-      padding: 7px 14px;
+      padding: 7px 13px;
       border-radius: 999px;
       cursor: pointer;
     }
-    .amt-btn.active { background: var(--gold); color: #0b1320; border-color: var(--gold); }
+    .amt-btn.active { background: var(--gold); color: #090d18; border-color: var(--gold); }
     .qr-wrap {
       background: #fff;
       border-radius: 16px;
       padding: 12px;
       display: inline-block;
       margin-bottom: 14px;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.45);
     }
-    .qr-img { width: 220px; height: auto; display: block; border-radius: 8px; }
+    .qr-img { width: 224px; height: auto; display: block; border-radius: 8px; }
     .bank-box {
       background: var(--surface-2);
       border-radius: 12px;
@@ -277,7 +520,7 @@
     }
     .copy-btn {
       background: var(--gold);
-      color: #0b1320;
+      color: #090d18;
       border: none;
       font-weight: 800;
       font-size: 12.5px;
@@ -291,7 +534,7 @@
       bottom: 22px;
       left: 50%;
       transform: translateX(-50%) translateY(20px);
-      background: #10b981;
+      background: var(--emerald);
       color: #fff;
       font-weight: 700;
       font-size: 13.5px;
@@ -303,40 +546,88 @@
       z-index: 99;
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
-    footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 28px; }
+    footer { text-align: center; font-size: 11.5px; color: var(--muted); margin-top: 26px; line-height: 1.6; }
   </style>
 </head>
 <body>
   <div class="container">
     <header class="hero">
-      <img class="hero-cover" src="./assets/cover.png" alt="Tiệm Phim Gốc Cây" />
-      <div class="hero-body">
-        <img class="avatar" src="./assets/avatar.png" alt="Avatar" />
-        <h1 class="brand-title" id="brandName">Tiệm Phim Gốc Cây</h1>
-        <div class="brand-handle" id="brandHandle">@tiemphimgoccay55</div>
+      <div class="hero-inner">
+        <div class="universe-pill">⚡ Hệ Sinh Thái 5 Kênh Chính Thức</div>
+        <div class="avatar-constellation" id="heroAvatars"></div>
+        <h1 class="brand-title" id="brandName">Vũ Trụ Phim Tàu</h1>
         <p class="brand-tagline" id="brandTagline"></p>
-        <a class="fb-btn" id="fbBtn" href="#" target="_blank" rel="noopener">
-          <span>▶</span> Theo dõi Page Facebook
-        </a>
+        <div class="stats-row" id="statsRow"></div>
       </div>
     </header>
 
     <nav class="tabs" role="tablist">
-      <button class="tab-btn active" data-tab="donate">☕ Ủng Hộ</button>
+      <button class="tab-btn active" data-tab="movies">🎬 Kho Phim</button>
       <button class="tab-btn" data-tab="shopee">🛒 Đồ Cày Phim</button>
-      <button class="tab-btn" data-tab="movies">🎬 Kho Phim</button>
+      <button class="tab-btn" data-tab="donate">☕ Ủng Hộ</button>
     </nav>
 
-    <!-- TAB 1 (DEFAULT): DONATE VIETQR -->
-    <section id="panel-donate" class="panel active">
+    <!-- TAB 1 (DEFAULT): KHO PHIM 5 KÊNH -->
+    <section id="panel-movies" class="panel active">
+      <div class="sec-label">
+        <span>Chọn kênh muốn cày</span>
+        <span id="epCounter"></span>
+      </div>
+      <div class="ch-strip" id="chStrip"></div>
+
+      <div class="ch-banner" id="chBanner">
+        <div class="ch-banner-left">
+          <img id="chBannerImg" alt="" />
+          <div>
+            <div class="ch-banner-title" id="chBannerTitle"></div>
+            <div class="ch-banner-sub" id="chBannerSub"></div>
+          </div>
+        </div>
+        <a class="fb-mini-btn" id="chBannerBtn" href="#" target="_blank" rel="noopener">▶ Follow FB</a>
+      </div>
+
+      <div class="search-row">
+        <input type="text" id="epSearch" class="search-box" placeholder="🔍 Tìm tên tập, số tập, thể loại..." />
+      </div>
+      <div class="pills" id="statusPills">
+        <button class="pill active" data-status="all">Tất cả</button>
+        <button class="pill" data-status="published">🔥 Đã lên sóng</button>
+        <button class="pill" data-status="scheduled">⏰ Sắp chiếu</button>
+      </div>
+
+      <div class="ep-list" id="epList"></div>
+
+      <div class="quick-cta">
+        <div class="quick-cta-text">
+          <strong>Cày phim đã mắt cùng Vũ Trụ Phim Tàu?</strong>
+          Tiếp động lực để team lồng tiếng ra 15 tập mới mỗi ngày!
+        </div>
+        <div class="quick-cta-btns">
+          <button class="mini-cta red" id="jumpShopee">🛒 Đồ Cày</button>
+          <button class="mini-cta gold" id="jumpDonate">☕ Trà Đá</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: GIỎ HÀNG SHOPEE -->
+    <section id="panel-shopee" class="panel">
+      <div class="shop-note">
+        🍿 Combo ăn vặt & phụ kiện cày phim cực chill team chọn lọc sẵn trên Shopee — bấm mua trực tiếp để ủng hộ Vũ Trụ Phim Tàu nhé!
+      </div>
+      <div class="shop-grid" id="shopGrid"></div>
+    </section>
+
+    <!-- TAB 3: DONATE VIETQR -->
+    <section id="panel-donate" class="panel">
       <div class="donate-card">
-        <div class="donate-heading">☕ Mời Gốc Cây Ly Trà Đá</div>
-        <p class="donate-sub">Tiếp thêm động lực để Gốc Cây lồng tiếng ra tập mới mỗi ngày nhé!</p>
+        <div class="donate-heading">☕ Mời Team Vũ Trụ Phim Tàu Ly Trà Đá</div>
+        <p class="donate-sub">Mỗi ly trà đá của bạn là động lực để 5 kênh lồng tiếng & vietsub lên sóng đều đặn mỗi ngày!</p>
         <div class="amount-row" id="amtRow">
           <button class="amt-btn active" data-amt="0">Tùy tâm</button>
           <button class="amt-btn" data-amt="10000">10K</button>
           <button class="amt-btn" data-amt="20000">20K</button>
           <button class="amt-btn" data-amt="50000">50K</button>
+          <button class="amt-btn" data-amt="100000">100K</button>
         </div>
         <div class="qr-wrap">
           <img id="qrImg" class="qr-img" alt="VietQR Donate" />
@@ -352,19 +643,10 @@
       </div>
     </section>
 
-    <!-- TAB 2: GIỎ HÀNG SHOPEE -->
-    <section id="panel-shopee" class="panel">
-      <div class="shop-grid" id="shopGrid"></div>
-    </section>
-
-    <!-- TAB 3: KHO PHIM -->
-    <section id="panel-movies" class="panel">
-      <input type="text" id="epSearch" class="search-box" placeholder="🔍 Tìm tên tập phim..." />
-      <div class="pills" id="catPills"></div>
-      <div class="ep-list" id="epList"></div>
-    </section>
-
-    <footer>© 2026 Tiệm Phim Gốc Cây • Made with ☕</footer>
+    <footer>
+      <div>© 2026 <strong>Vũ Trụ Phim Tàu</strong> • 5 Kênh Hoạt Hình Lồng Tiếng & Vietsub</div>
+      <div id="updatedFooter"></div>
+    </footer>
   </div>
 
   <div class="toast" id="toast">Đã sao chép số tài khoản!</div>
@@ -372,62 +654,153 @@
   <script src="./data.js"></script>
   <script>
     const cfg = window.SITE_CONFIG;
+    const chMap = Object.fromEntries(cfg.channels.map(c => [c.id, c]));
+
     document.getElementById("brandName").textContent = cfg.brandName;
-    document.getElementById("brandHandle").textContent = cfg.handle;
     document.getElementById("brandTagline").textContent = cfg.tagline;
-    document.getElementById("fbBtn").href = cfg.facebookUrl;
+    document.getElementById("updatedFooter").textContent = cfg.updatedAt ? `Cập nhật kho phim: ${cfg.updatedAt}` : "";
 
-    // Tabs
+    const liveCount = cfg.episodes.filter(e => e.status === "published").length;
+    const soonCount = cfg.episodes.filter(e => e.status !== "published").length;
+    document.getElementById("statsRow").innerHTML = `
+      <span class="stat-chip">📺 <strong>${cfg.channels.length}</strong> Kênh</span>
+      <span class="stat-chip">🎬 <strong>${liveCount}</strong> Tập Đã Chiếu</span>
+      <span class="stat-chip">⏰ <strong>${soonCount}</strong> Tập Sắp Lên Sóng</span>
+    `;
+
+    // Hero 5-avatar constellation
+    document.getElementById("heroAvatars").innerHTML = cfg.channels.map(c => `
+      <button class="hero-ch-btn" data-ch="${c.id}" title="${c.name}">
+        <img src="${c.avatar}" alt="${c.name}" />
+      </button>
+    `).join("");
+
+    // Tab switching
+    function switchTab(tabName) {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tabName));
+      document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === "panel-" + tabName));
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
     document.querySelectorAll(".tab-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
-        document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
-        btn.classList.add("active");
-        document.getElementById("panel-" + btn.dataset.tab).classList.add("active");
-      });
+      btn.addEventListener("click", () => switchTab(btn.dataset.tab));
     });
+    document.getElementById("jumpShopee").addEventListener("click", () => switchTab("shopee"));
+    document.getElementById("jumpDonate").addEventListener("click", () => switchTab("donate"));
 
-    // Episodes & Filter
-    let activeCat = "Tất cả";
-    const pillsEl = document.getElementById("catPills");
+    // State + URL deep link (?kenh=nhu&tab=movies)
+    const qs = new URLSearchParams(window.location.search);
+    let activeChannel = chMap[qs.get("kenh")] ? qs.get("kenh") : "all";
+    let activeStatus = "all";
+    if (["movies", "shopee", "donate"].includes(qs.get("tab"))) {
+      switchTab(qs.get("tab"));
+    }
+
+    const chStripEl = document.getElementById("chStrip");
+    const chBannerEl = document.getElementById("chBanner");
     const epListEl = document.getElementById("epList");
+    const epCounterEl = document.getElementById("epCounter");
     const searchEl = document.getElementById("epSearch");
 
-    function renderPills() {
-      pillsEl.innerHTML = cfg.categories.map(c =>
-        `<button class="pill ${c === activeCat ? "active" : ""}" data-cat="${c}">${c}</button>`
-      ).join("");
-      pillsEl.querySelectorAll(".pill").forEach(p => {
-        p.addEventListener("click", () => {
-          activeCat = p.dataset.cat;
-          renderPills();
+    function selectChannel(chId) {
+      activeChannel = chId;
+      switchTab("movies");
+      renderChannels();
+      renderEpisodes();
+    }
+
+    document.querySelectorAll(".hero-ch-btn").forEach(btn => {
+      btn.addEventListener("click", () => selectChannel(btn.dataset.ch));
+    });
+
+    function renderChannels() {
+      const counts = {};
+      cfg.episodes.forEach(e => {
+        if (e.status === "published") counts[e.channel] = (counts[e.channel] || 0) + 1;
+      });
+      const allCard = `
+        <button class="ch-card ${activeChannel === "all" ? "active" : ""}" data-ch="all">
+          <div class="ch-all-icon">🌌</div>
+          <div class="ch-card-name">Tất cả 5 Kênh</div>
+          <span class="ch-card-meta">${liveCount} tập live</span>
+        </button>
+      `;
+      const cards = cfg.channels.map(c => `
+        <button class="ch-card ${activeChannel === c.id ? "active" : ""}" data-ch="${c.id}">
+          <img class="ch-card-av" src="${c.avatar}" alt="${c.name}" loading="lazy" />
+          <div class="ch-card-name">${c.name}</div>
+          <span class="ch-card-meta">${counts[c.id] || 0} tập • ${c.genre}</span>
+        </button>
+      `).join("");
+      chStripEl.innerHTML = allCard + cards;
+      chStripEl.querySelectorAll(".ch-card").forEach(el => {
+        el.addEventListener("click", () => {
+          activeChannel = el.dataset.ch;
+          renderChannels();
           renderEpisodes();
         });
       });
+
+      if (activeChannel !== "all" && chMap[activeChannel]) {
+        const c = chMap[activeChannel];
+        document.getElementById("chBannerImg").src = c.avatar;
+        document.getElementById("chBannerTitle").textContent = c.name;
+        document.getElementById("chBannerSub").textContent = `${c.series} • Lịch chiếu: ${c.schedule}`;
+        document.getElementById("chBannerBtn").href = c.fbUrl;
+        chBannerEl.classList.add("show");
+      } else {
+        chBannerEl.classList.remove("show");
+      }
     }
+
+    document.querySelectorAll("#statusPills .pill").forEach(p => {
+      p.addEventListener("click", () => {
+        activeStatus = p.dataset.status;
+        document.querySelectorAll("#statusPills .pill").forEach(x => x.classList.toggle("active", x === p));
+        renderEpisodes();
+      });
+    });
 
     function renderEpisodes() {
       const q = (searchEl.value || "").toLowerCase().trim();
-      const filtered = cfg.episodes.filter(e =>
-        (activeCat === "Tất cả" || e.category === activeCat) &&
-        (!q || e.title.toLowerCase().includes(q) || e.ep.toLowerCase().includes(q))
-      );
-      epListEl.innerHTML = filtered.length ? filtered.map(e => `
-        <a class="ep-card" href="${e.fbUrl}" target="_blank" rel="noopener">
-          <div>
-            <div class="ep-meta">
-              <span class="ep-badge">${e.ep}</span>
-              <span class="ep-cat">${e.category}</span>
-              <span class="ep-dur">• ${e.duration}</span>
+      const filtered = cfg.episodes.filter(e => {
+        if (activeChannel !== "all" && e.channel !== activeChannel) return false;
+        if (activeStatus === "published" && e.status !== "published") return false;
+        if (activeStatus === "scheduled" && e.status === "published") return false;
+        if (q) {
+          const ch = chMap[e.channel] || {};
+          const hay = `${e.ep} ${e.title} ${ch.name || ""} ${ch.series || ""} ${ch.genre || ""}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      epCounterEl.textContent = `${filtered.length} tập`;
+      epListEl.innerHTML = filtered.length ? filtered.map(e => {
+        const ch = chMap[e.channel] || { name: e.channel, avatar: "./assets/ch_goccay.jpg", fbUrl: "#" };
+        const isLive = e.status === "published";
+        const href = isLive ? e.fbUrl : ch.fbUrl;
+        const badge = isLive
+          ? (e.isNew ? `<span class="ep-status-new">MỚI</span>` : "")
+          : `<span class="ep-status-soon">⏰ Sắp chiếu</span>`;
+        return `
+          <a class="ep-card ${isLive ? "" : "upcoming"}" href="${href}" target="_blank" rel="noopener">
+            <div class="ep-body">
+              <div class="ep-meta">
+                <span class="ep-ch-mini"><img src="${ch.avatar}" alt="" />${ch.shortName}</span>
+                <span class="ep-badge">${e.ep}</span>
+                ${badge}
+                <span class="ep-dur">• ${e.duration}</span>
+              </div>
+              <div class="ep-title">${e.title}</div>
             </div>
-            <div class="ep-title">${e.title}</div>
-          </div>
-          <div class="play-chip">▶</div>
-        </a>
-      `).join("") : `<div style="text-align:center;color:var(--muted);padding:24px;">Không tìm thấy tập phim phù hợp.</div>`;
+            <div class="play-chip">${isLive ? "▶" : "🔔"}</div>
+          </a>
+        `;
+      }).join("") : `<div style="text-align:center;color:var(--muted);padding:26px;">Không tìm thấy tập phim phù hợp.</div>`;
     }
+
     searchEl.addEventListener("input", renderEpisodes);
-    renderPills();
+    renderChannels();
     renderEpisodes();
 
     // Shopee Grid
