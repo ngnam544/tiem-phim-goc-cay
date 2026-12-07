@@ -9,6 +9,10 @@
   <meta property="og:description" content="Xem full tất cả các tập mới nhất từ 5 kênh: Tiệm Phim Gốc Cây, Trạm Drama Hoạt Hình, Lớp Học Bất Ổn 3D, Thánh Ăn Hoạt Hình & Góc Cổ Trang 3D." />
   <meta property="og:image" content="./assets/cover_goccay.jpg" />
   <link rel="icon" type="image/jpeg" href="./assets/ch_goccay.jpg" />
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
   <style>
     :root {
       --bg: #080c17;
@@ -628,6 +632,18 @@
   <script>
     const cfg = window.SITE_CONFIG;
     const chMap = Object.fromEntries(cfg.channels.map(c => [c.id, c]));
+    const entryChannel = new URLSearchParams(window.location.search).get("kenh") || "direct";
+
+    function trackEv(name, props) {
+      try {
+        if (typeof window.va === "function") {
+          window.va("event", { name, data: Object.assign({ kenh: entryChannel }, props || {}) });
+        }
+        if (typeof window.gtag === "function") {
+          window.gtag("event", name, Object.assign({ kenh: entryChannel }, props || {}));
+        }
+      } catch (_) {}
+    }
 
     document.getElementById("brandName").textContent = cfg.brandName;
     document.getElementById("brandTagline").textContent = cfg.tagline;
@@ -675,6 +691,7 @@
 
     function selectChannel(chId) {
       activeChannel = chId;
+      trackEv("select_channel", { channel: chId });
       switchTab("movies");
       renderChannels();
       renderEpisodes();
@@ -776,8 +793,8 @@
     renderEpisodes();
 
     // Shopee Grid
-    document.getElementById("shopGrid").innerHTML = cfg.shopeeItems.map(item => `
-      <a class="shop-card" href="${item.url}" target="_blank" rel="noopener">
+    document.getElementById("shopGrid").innerHTML = cfg.shopeeItems.map((item, idx) => `
+      <a class="shop-card" data-shop-idx="${idx}" href="${item.url}" target="_blank" rel="noopener">
         <div class="shop-img-wrap">
           <img class="shop-img" src="${item.img}" alt="${item.title}" loading="lazy" />
           ${item.tag ? `<span class="shop-tag">${item.tag}</span>` : ""}
@@ -791,6 +808,21 @@
         </div>
       </a>
     `).join("");
+
+    document.getElementById("epList").addEventListener("click", (ev) => {
+      const card = ev.target.closest(".ep-card");
+      if (card) trackEv("click_episode", { href: card.getAttribute("href") || "", channel: activeChannel });
+    });
+    document.getElementById("chBannerBtn").addEventListener("click", () => {
+      trackEv("click_follow_fb", { channel: activeChannel });
+    });
+    document.getElementById("shopGrid").addEventListener("click", (ev) => {
+      const card = ev.target.closest(".shop-card");
+      if (card) {
+        const it = cfg.shopeeItems[Number(card.dataset.shopIdx)] || {};
+        trackEv("click_shopee", { item: (it.title || "").slice(0, 60) });
+      }
+    });
   </script>
 </body>
 </html>
