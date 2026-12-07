@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Vũ Trụ Phim Tàu — Kho Hoạt Hình Lồng Tiếng & Vietsub 5 Kênh</title>
-  <meta name="description" content="Vũ Trụ Phim Tàu — Tổng hợp đầy đủ các tập hoạt hình Trung Quốc lồng tiếng & vietsub từ 5 kênh Facebook cực cuốn mỗi ngày!" />
-  <meta property="og:title" content="Vũ Trụ Phim Tàu — Kho Hoạt Hình 5 Kênh Cập Nhật Mỗi Ngày" />
-  <meta property="og:description" content="Xem full tất cả các tập mới nhất từ 5 kênh: Tiệm Phim Gốc Cây, Trạm Drama Hoạt Hình, Lớp Học Bất Ổn 3D, Thánh Ăn Hoạt Hình & Góc Cổ Trang 3D." />
+  <title>Vũ Trụ Phim Tàu — Kho Phim Hoạt Hình Lồng Tiếng & Vietsub</title>
+  <meta name="description" content="Vũ Trụ Phim Tàu — Tuyển tập hoạt hình Trung Quốc lồng tiếng & vietsub theo từng bộ phim: Mạnh Bà Thức Tỉnh, Cẩu Ca Jack Su, Trà A Nhị Trung 3D, Ngài Bất Bạch Ngật..." />
+  <meta property="og:title" content="Vũ Trụ Phim Tàu — Kho Phim Hoạt Hình Cập Nhật Mỗi Ngày" />
+  <meta property="og:description" content="Xem full trọn bộ theo từng series: Mạnh Bà Thức Tỉnh, Cẩu Ca Jack Su, Trà A Nhị Trung 3D, Ngài Bất Bạch Ngật, Liên Minh Chòm Sao & Trường Học Thần Tiên." />
   <meta property="og:image" content="./assets/cover_goccay.jpg" />
   <link rel="icon" type="image/jpeg" href="./assets/ch_goccay.jpg" />
   <script>
@@ -222,22 +222,22 @@
       box-shadow: 0 6px 18px rgba(250, 204, 21, 0.16);
     }
     .ch-card-av {
-      width: 46px;
-      height: 46px;
-      border-radius: 50%;
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
       object-fit: cover;
       border: 2px solid rgba(255,255,255,0.2);
       background: #0b1220;
     }
     .ch-card.active .ch-card-av { border-color: var(--gold); }
     .ch-all-icon {
-      width: 46px;
-      height: 46px;
-      border-radius: 50%;
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 20px;
+      font-size: 24px;
       background: linear-gradient(135deg, #ef4444, #f59e0b);
       border: 2px solid rgba(255,255,255,0.25);
     }
@@ -276,9 +276,9 @@
     .ch-banner.show { display: flex; }
     .ch-banner-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
     .ch-banner-left img {
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
       object-fit: cover;
       border: 2px solid var(--gold);
       flex: 0 0 auto;
@@ -560,7 +560,7 @@
   <div class="container">
     <header class="hero">
       <div class="hero-inner">
-        <div class="universe-pill">⚡ Hệ Sinh Thái 5 Kênh Chính Thức</div>
+        <div class="universe-pill">🎬 Kho Phim Hoạt Hình Tuyển Chọn</div>
         <div class="avatar-constellation" id="heroAvatars"></div>
         <h1 class="brand-title" id="brandName">Vũ Trụ Phim Tàu</h1>
         <p class="brand-tagline" id="brandTagline"></p>
@@ -573,10 +573,10 @@
       <button class="tab-btn" data-tab="shopee">🛒 Đồ Cày Phim</button>
     </nav>
 
-    <!-- TAB 1 (DEFAULT): KHO PHIM 5 KÊNH -->
+    <!-- TAB 1 (DEFAULT): KHO PHIM THEO TỪNG BỘ -->
     <section id="panel-movies" class="panel active">
       <div class="sec-label">
-        <span>Chọn kênh muốn cày</span>
+        <span>Chọn bộ phim muốn cày</span>
         <span id="epCounter"></span>
       </div>
       <div class="ch-strip" id="chStrip"></div>
@@ -589,11 +589,11 @@
             <div class="ch-banner-sub" id="chBannerSub"></div>
           </div>
         </div>
-        <a class="fb-mini-btn" id="chBannerBtn" href="#" target="_blank" rel="noopener">▶ Follow FB</a>
+        <a class="fb-mini-btn" id="chBannerBtn" href="#" target="_blank" rel="noopener">▶ Xem Kênh</a>
       </div>
 
       <div class="search-row">
-        <input type="text" id="epSearch" class="search-box" placeholder="🔍 Tìm tên tập, số tập, thể loại..." />
+        <input type="text" id="epSearch" class="search-box" placeholder="🔍 Tìm tên phim, tập phim, thể loại..." />
       </div>
       <div class="pills" id="statusPills">
         <button class="pill active" data-status="all">Tất cả</button>
@@ -623,7 +623,7 @@
     </section>
 
     <footer>
-      <div>© 2026 <strong>Vũ Trụ Phim Tàu</strong> • 5 Kênh Hoạt Hình Lồng Tiếng & Vietsub</div>
+      <div>© 2026 <strong>Vũ Trụ Phim Tàu</strong> • Kho Hoạt Hình Lồng Tiếng & Vietsub</div>
       <div id="updatedFooter"></div>
     </footer>
   </div>
@@ -631,16 +631,19 @@
   <script src="./data.js"></script>
   <script>
     const cfg = window.SITE_CONFIG;
-    const chMap = Object.fromEntries(cfg.channels.map(c => [c.id, c]));
-    const entryChannel = new URLSearchParams(window.location.search).get("kenh") || "direct";
+    const seriesList = cfg.series || [];
+    const seriesMap = Object.fromEntries(seriesList.map(s => [s.id, s]));
+    const defaultByChannel = cfg.channelDefaultSeries || {};
+    const qsInit = new URLSearchParams(window.location.search);
+    const entrySource = qsInit.get("phim") || qsInit.get("kenh") || "direct";
 
     function trackEv(name, props) {
       try {
         if (typeof window.va === "function") {
-          window.va("event", { name, data: Object.assign({ kenh: entryChannel }, props || {}) });
+          window.va("event", { name, data: Object.assign({ src: entrySource }, props || {}) });
         }
         if (typeof window.gtag === "function") {
-          window.gtag("event", name, Object.assign({ kenh: entryChannel }, props || {}));
+          window.gtag("event", name, Object.assign({ src: entrySource }, props || {}));
         }
       } catch (_) {}
     }
@@ -652,15 +655,15 @@
     const liveCount = cfg.episodes.filter(e => e.status === "published").length;
     const soonCount = cfg.episodes.filter(e => e.status !== "published").length;
     document.getElementById("statsRow").innerHTML = `
-      <span class="stat-chip">📺 <strong>${cfg.channels.length}</strong> Kênh</span>
+      <span class="stat-chip">🎞️ <strong>${seriesList.length}</strong> Bộ Phim</span>
       <span class="stat-chip">🎬 <strong>${liveCount}</strong> Tập Đã Chiếu</span>
       <span class="stat-chip">⏰ <strong>${soonCount}</strong> Tập Sắp Lên Sóng</span>
     `;
 
-    // Hero 5-avatar constellation
-    document.getElementById("heroAvatars").innerHTML = cfg.channels.map(c => `
-      <button class="hero-ch-btn" data-ch="${c.id}" title="${c.name}">
-        <img src="${c.avatar}" alt="${c.name}" />
+    // Hero top-5 movie poster constellation
+    document.getElementById("heroAvatars").innerHTML = seriesList.slice(0, 5).map(s => `
+      <button class="hero-ch-btn" data-series="${s.id}" title="${s.name}">
+        <img src="${s.poster}" alt="${s.name}" />
       </button>
     `).join("");
 
@@ -675,12 +678,18 @@
     });
     document.getElementById("jumpShopee").addEventListener("click", () => switchTab("shopee"));
 
-    // State + URL deep link (?kenh=nhu&tab=movies)
-    const qs = new URLSearchParams(window.location.search);
-    let activeChannel = chMap[qs.get("kenh")] ? qs.get("kenh") : "all";
+    // State + URL deep link (?phim=manhba OR legacy ?kenh=xechill)
+    const phimParam = qsInit.get("phim");
+    const kenhParam = qsInit.get("kenh");
+    let activeSeries = "all";
+    if (phimParam && seriesMap[phimParam]) {
+      activeSeries = phimParam;
+    } else if (kenhParam && defaultByChannel[kenhParam] && seriesMap[defaultByChannel[kenhParam]]) {
+      activeSeries = defaultByChannel[kenhParam];
+    }
     let activeStatus = "all";
-    if (["movies", "shopee"].includes(qs.get("tab"))) {
-      switchTab(qs.get("tab"));
+    if (["movies", "shopee"].includes(qsInit.get("tab"))) {
+      switchTab(qsInit.get("tab"));
     }
 
     const chStripEl = document.getElementById("chStrip");
@@ -689,52 +698,53 @@
     const epCounterEl = document.getElementById("epCounter");
     const searchEl = document.getElementById("epSearch");
 
-    function selectChannel(chId) {
-      activeChannel = chId;
-      trackEv("select_channel", { channel: chId });
+    function selectSeries(sid) {
+      activeSeries = sid;
+      trackEv("select_series", { series: sid });
       switchTab("movies");
-      renderChannels();
+      renderSeriesStrip();
       renderEpisodes();
     }
 
     document.querySelectorAll(".hero-ch-btn").forEach(btn => {
-      btn.addEventListener("click", () => selectChannel(btn.dataset.ch));
+      btn.addEventListener("click", () => selectSeries(btn.dataset.series));
     });
 
-    function renderChannels() {
-      const counts = {};
+    function renderSeriesStrip() {
+      const totalCounts = {};
       cfg.episodes.forEach(e => {
-        if (e.status === "published") counts[e.channel] = (counts[e.channel] || 0) + 1;
+        totalCounts[e.series] = (totalCounts[e.series] || 0) + 1;
       });
       const allCard = `
-        <button class="ch-card ${activeChannel === "all" ? "active" : ""}" data-ch="all">
+        <button class="ch-card ${activeSeries === "all" ? "active" : ""}" data-series="all">
           <div class="ch-all-icon">🌌</div>
-          <div class="ch-card-name">Tất cả 5 Kênh</div>
-          <span class="ch-card-meta">${liveCount} tập live</span>
+          <div class="ch-card-name">Tất Cả Phim</div>
+          <span class="ch-card-meta">${cfg.episodes.length} tập</span>
         </button>
       `;
-      const cards = cfg.channels.map(c => `
-        <button class="ch-card ${activeChannel === c.id ? "active" : ""}" data-ch="${c.id}">
-          <img class="ch-card-av" src="${c.avatar}" alt="${c.name}" loading="lazy" />
-          <div class="ch-card-name">${c.name}</div>
-          <span class="ch-card-meta">${counts[c.id] || 0} tập • ${c.genre}</span>
+      const cards = seriesList.map(s => `
+        <button class="ch-card ${activeSeries === s.id ? "active" : ""}" data-series="${s.id}">
+          <img class="ch-card-av" src="${s.poster}" alt="${s.name}" loading="lazy" />
+          <div class="ch-card-name">${s.name}</div>
+          <span class="ch-card-meta">${totalCounts[s.id] || 0} tập • ${s.genre}</span>
         </button>
       `).join("");
       chStripEl.innerHTML = allCard + cards;
       chStripEl.querySelectorAll(".ch-card").forEach(el => {
         el.addEventListener("click", () => {
-          activeChannel = el.dataset.ch;
-          renderChannels();
+          activeSeries = el.dataset.series;
+          trackEv("select_series", { series: activeSeries });
+          renderSeriesStrip();
           renderEpisodes();
         });
       });
 
-      if (activeChannel !== "all" && chMap[activeChannel]) {
-        const c = chMap[activeChannel];
-        document.getElementById("chBannerImg").src = c.avatar;
-        document.getElementById("chBannerTitle").textContent = c.name;
-        document.getElementById("chBannerSub").textContent = `${c.series} • Lịch chiếu: ${c.schedule}`;
-        document.getElementById("chBannerBtn").href = c.fbUrl;
+      if (activeSeries !== "all" && seriesMap[activeSeries]) {
+        const s = seriesMap[activeSeries];
+        document.getElementById("chBannerImg").src = s.poster;
+        document.getElementById("chBannerTitle").textContent = s.name;
+        document.getElementById("chBannerSub").textContent = `${s.desc} • Chiếu: ${s.schedule}`;
+        document.getElementById("chBannerBtn").href = s.fbUrl;
         chBannerEl.classList.add("show");
       } else {
         chBannerEl.classList.remove("show");
@@ -751,31 +761,36 @@
 
     function renderEpisodes() {
       const q = (searchEl.value || "").toLowerCase().trim();
-      const filtered = cfg.episodes.filter(e => {
-        if (activeChannel !== "all" && e.channel !== activeChannel) return false;
+      let filtered = cfg.episodes.filter(e => {
+        if (activeSeries !== "all" && e.series !== activeSeries) return false;
         if (activeStatus === "published" && e.status !== "published") return false;
         if (activeStatus === "scheduled" && e.status === "published") return false;
         if (q) {
-          const ch = chMap[e.channel] || {};
-          const hay = `${e.ep} ${e.title} ${ch.name || ""} ${ch.series || ""} ${ch.genre || ""}`.toLowerCase();
+          const s = seriesMap[e.series] || {};
+          const hay = `${e.ep} ${e.title} ${s.name || ""} ${s.genre || ""} ${s.desc || ""}`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
       });
 
+      // Inside a specific movie series, sort sequentially Tập 01 -> Tập 02 -> ... for binge watching!
+      if (activeSeries !== "all") {
+        filtered = filtered.slice().sort((a, b) => a.epNum - b.epNum);
+      }
+
       epCounterEl.textContent = `${filtered.length} tập`;
       epListEl.innerHTML = filtered.length ? filtered.map(e => {
-        const ch = chMap[e.channel] || { name: e.channel, avatar: "./assets/ch_goccay.jpg", fbUrl: "#" };
+        const s = seriesMap[e.series] || { name: e.series, shortName: e.series, poster: "./assets/poster_giacat.jpg", fbUrl: "#" };
         const isLive = e.status === "published";
-        const href = isLive ? e.fbUrl : ch.fbUrl;
+        const href = isLive ? e.fbUrl : s.fbUrl;
         const badge = isLive
           ? (e.isNew ? `<span class="ep-status-new">MỚI</span>` : "")
           : `<span class="ep-status-soon">⏰ Sắp chiếu</span>`;
         return `
-          <a class="ep-card ${isLive ? "" : "upcoming"}" href="${href}" target="_blank" rel="noopener">
+          <a class="ep-card ${isLive ? "" : "upcoming"}" data-series="${e.series}" href="${href}" target="_blank" rel="noopener">
             <div class="ep-body">
               <div class="ep-meta">
-                <span class="ep-ch-mini"><img src="${ch.avatar}" alt="" />${ch.shortName}</span>
+                <span class="ep-ch-mini"><img src="${s.poster}" alt="" />${s.shortName}</span>
                 <span class="ep-badge">${e.ep}</span>
                 ${badge}
                 <span class="ep-dur">• ${e.duration}</span>
@@ -789,7 +804,7 @@
     }
 
     searchEl.addEventListener("input", renderEpisodes);
-    renderChannels();
+    renderSeriesStrip();
     renderEpisodes();
 
     // Shopee Grid
@@ -811,10 +826,10 @@
 
     document.getElementById("epList").addEventListener("click", (ev) => {
       const card = ev.target.closest(".ep-card");
-      if (card) trackEv("click_episode", { href: card.getAttribute("href") || "", channel: activeChannel });
+      if (card) trackEv("click_episode", { href: card.getAttribute("href") || "", series: card.dataset.series || activeSeries });
     });
     document.getElementById("chBannerBtn").addEventListener("click", () => {
-      trackEv("click_follow_fb", { channel: activeChannel });
+      trackEv("click_follow_fb", { series: activeSeries });
     });
     document.getElementById("shopGrid").addEventListener("click", (ev) => {
       const card = ev.target.closest(".shop-card");

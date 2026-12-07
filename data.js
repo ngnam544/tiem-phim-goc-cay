@@ -1,13 +1,106 @@
 // =========================================================================
 // VŨ TRỤ PHIM TÀU — TỰ ĐỘNG ĐỒNG BỘ TỪ 5 PAGE FACEBOOK (sync_universe_lp.py)
-// Updated: 07/12/2026 17:18 GMT+7
+// Updated: 07/12/2026 17:28 GMT+7
 // =========================================================================
 
 window.SITE_CONFIG = {
   "brandName": "Vũ Trụ Phim Tàu",
-  "tagline": "Kho hoạt hình Trung Quốc lồng tiếng & vietsub từ 5 kênh — Ra 15 tập mới mỗi ngày!",
+  "tagline": "Kho hoạt hình Trung Quốc lồng tiếng & vietsub tuyển chọn — Cập nhật tập mới mỗi ngày!",
   "lpUrl": "https://tiemphimgoccay.vercel.app",
-  "updatedAt": "07/12/2026 17:18 GMT+7",
+  "updatedAt": "07/12/2026 17:28 GMT+7",
+  "series": [
+    {
+      "id": "manhba",
+      "name": "Mạnh Bà Thức Tỉnh",
+      "shortName": "Mạnh Bà",
+      "genre": "Cổ Trang 3D",
+      "desc": "Mạnh Bà thức tỉnh ký ức 300 năm, bắt tay Thanh Hư Chân Quân lật án Địa Phủ!",
+      "poster": "./assets/poster_manhba.jpg",
+      "channel": "xechill",
+      "channelName": "Góc Cổ Trang 3D",
+      "schedule": "13:30 • 19:30 • 22:30",
+      "fbUrl": "https://www.facebook.com/1528202947041414"
+    },
+    {
+      "id": "cauca",
+      "name": "Cẩu Ca Jack Su",
+      "shortName": "Cẩu Ca",
+      "genre": "Drama 9:16",
+      "desc": "Tổng tài Cẩu Ca vả mặt trà xanh & loạt pha sủng ái Hỏa Hỏa cực ngọt!",
+      "poster": "./assets/poster_cauca.jpg",
+      "channel": "nhu",
+      "channelName": "Góc Nhà của Như",
+      "schedule": "12:00 • 18:00 • 21:00",
+      "fbUrl": "https://www.facebook.com/683605718170621"
+    },
+    {
+      "id": "traanhitrung",
+      "name": "Trà A Nhị Trung 3D",
+      "shortName": "Trà A Nhị Trung",
+      "genre": "Hài 3D",
+      "desc": "Hội học sinh bất ổn & những pha đối phó thầy cô cười bể bụng!",
+      "poster": "./assets/poster_traanhitrung.jpg",
+      "channel": "goctro",
+      "channelName": "Lớp Học Bất Ổn 3D",
+      "schedule": "12:30 • 18:30 • 21:30",
+      "fbUrl": "https://www.facebook.com/1496557503546625"
+    },
+    {
+      "id": "batbachngat",
+      "name": "Ngài Bất Bạch Ngật",
+      "shortName": "Bất Bạch Ngật",
+      "genre": "Ẩm Thực",
+      "desc": "Giải mã bí mật ẩm thực & kiến thức ăn uống cực mặn mỗi ngày!",
+      "poster": "./assets/poster_batbachngat.jpg",
+      "channel": "boss",
+      "channelName": "Thánh Ăn Hoạt Hình",
+      "schedule": "13:00 • 19:00 • 22:00",
+      "fbUrl": "https://www.facebook.com/1521645491023003"
+    },
+    {
+      "id": "chomsao",
+      "name": "Liên Minh Chòm Sao",
+      "shortName": "Chòm Sao",
+      "genre": "Siêu Năng Lực",
+      "desc": "Hạ Tiểu Lãng & lớp Cún Chòm Sao đại náo trường học bằng loạt siêu năng lực bá đạo!",
+      "poster": "./assets/poster_chomsao.jpg",
+      "channel": "goccay",
+      "channelName": "Tiệm Phim Góc Cây",
+      "schedule": "11:30 • 17:30 • 20:30",
+      "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
+    },
+    {
+      "id": "giacat",
+      "name": "Trường Học Thần Tiên",
+      "shortName": "Thần Tiên",
+      "genre": "Huyền Huyễn",
+      "desc": "Gia Cát Cửu Cửu & lớp Thần Tiên vượt phó bản Người Giả đầy kịch tính!",
+      "poster": "./assets/poster_giacat.jpg",
+      "channel": "goccay",
+      "channelName": "Tiệm Phim Góc Cây",
+      "schedule": "11:30 • 17:30 • 20:30",
+      "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
+    },
+    {
+      "id": "asi",
+      "name": "A Sĩ & Tiểu Linh Đang",
+      "shortName": "A Sĩ Chibi",
+      "genre": "Cổ Trang Hài",
+      "desc": "Tuyển tập đặc biệt hoạt hình cổ trang chibi vui nhộn.",
+      "poster": "./assets/poster_asi.jpg",
+      "channel": "xechill",
+      "channelName": "Góc Cổ Trang 3D",
+      "schedule": "Tập đặc biệt",
+      "fbUrl": "https://www.facebook.com/1528202947041414"
+    }
+  ],
+  "channelDefaultSeries": {
+    "xechill": "manhba",
+    "nhu": "cauca",
+    "goctro": "traanhitrung",
+    "boss": "batbachngat",
+    "goccay": "giacat"
+  },
   "channels": [
     {
       "id": "goccay",
@@ -106,6 +199,7 @@ window.SITE_CONFIG = {
   ],
   "episodes": [
     {
+      "series": "asi",
       "channel": "xechill",
       "epNum": 4,
       "ep": "Tập 04",
@@ -116,6 +210,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/30585854957681042/"
     },
     {
+      "series": "batbachngat",
       "channel": "boss",
       "epNum": 4,
       "ep": "Tập 04",
@@ -126,6 +221,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/2057335121623258/"
     },
     {
+      "series": "traanhitrung",
       "channel": "goctro",
       "epNum": 4,
       "ep": "Tập 04",
@@ -136,6 +232,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/1701588301592623/"
     },
     {
+      "series": "cauca",
       "channel": "nhu",
       "epNum": 4,
       "ep": "Tập 04",
@@ -146,6 +243,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/1108445842171297/"
     },
     {
+      "series": "giacat",
       "channel": "goccay",
       "epNum": 14,
       "ep": "Tập 14",
@@ -156,6 +254,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/1141338678735468/"
     },
     {
+      "series": "asi",
       "channel": "xechill",
       "epNum": 3,
       "ep": "Tập 03",
@@ -166,6 +265,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/1837588734055058/"
     },
     {
+      "series": "batbachngat",
       "channel": "boss",
       "epNum": 3,
       "ep": "Tập 03",
@@ -176,6 +276,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/1604522665032153/"
     },
     {
+      "series": "traanhitrung",
       "channel": "goctro",
       "epNum": 3,
       "ep": "Tập 03",
@@ -186,6 +287,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/41850056677926320/"
     },
     {
+      "series": "cauca",
       "channel": "nhu",
       "epNum": 3,
       "ep": "Tập 03",
@@ -196,6 +298,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/1537797454837716/"
     },
     {
+      "series": "giacat",
       "channel": "goccay",
       "epNum": 13,
       "ep": "Tập 13",
@@ -206,6 +309,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/1470251954529977/"
     },
     {
+      "series": "batbachngat",
       "channel": "boss",
       "epNum": 2,
       "ep": "Tập 02",
@@ -216,6 +320,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/2377621186368251/"
     },
     {
+      "series": "traanhitrung",
       "channel": "goctro",
       "epNum": 2,
       "ep": "Tập 02",
@@ -226,6 +331,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/2039417800109452/"
     },
     {
+      "series": "cauca",
       "channel": "nhu",
       "epNum": 2,
       "ep": "Tập 02",
@@ -236,6 +342,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/1193380230029843/"
     },
     {
+      "series": "giacat",
       "channel": "goccay",
       "epNum": 12,
       "ep": "Tập 12",
@@ -246,6 +353,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/2031340574208959/"
     },
     {
+      "series": "asi",
       "channel": "xechill",
       "epNum": 1,
       "ep": "Tập 01",
@@ -256,6 +364,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/2410167859721102/"
     },
     {
+      "series": "batbachngat",
       "channel": "boss",
       "epNum": 1,
       "ep": "Tập 01",
@@ -266,6 +375,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/1180673908151231/"
     },
     {
+      "series": "traanhitrung",
       "channel": "goctro",
       "epNum": 1,
       "ep": "Tập 01",
@@ -276,6 +386,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/2390358434834280/"
     },
     {
+      "series": "cauca",
       "channel": "nhu",
       "epNum": 1,
       "ep": "Tập 01",
@@ -286,6 +397,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/2104142356935983/"
     },
     {
+      "series": "giacat",
       "channel": "goccay",
       "epNum": 11,
       "ep": "Tập 11",
@@ -296,6 +408,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/1627995591860498/"
     },
     {
+      "series": "giacat",
       "channel": "goccay",
       "epNum": 10,
       "ep": "Tập 10",
@@ -306,6 +419,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/1156552730497681/"
     },
     {
+      "series": "giacat",
       "channel": "goccay",
       "epNum": 9,
       "ep": "Tập 09",
@@ -316,6 +430,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/1166277295883585/"
     },
     {
+      "series": "giacat",
       "channel": "goccay",
       "epNum": 8,
       "ep": "Tập 08",
@@ -326,6 +441,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/997567806310611/"
     },
     {
+      "series": "giacat",
       "channel": "goccay",
       "epNum": 7,
       "ep": "Tập 07",
@@ -336,6 +452,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/1145112911735474/"
     },
     {
+      "series": "giacat",
       "channel": "goccay",
       "epNum": 6,
       "ep": "Tập 06",
@@ -346,6 +463,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/2358225798275265/"
     },
     {
+      "series": "giacat",
       "channel": "goccay",
       "epNum": 5,
       "ep": "Tập 05",
@@ -356,6 +474,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/1509362451007335/"
     },
     {
+      "series": "giacat",
       "channel": "goccay",
       "epNum": 3,
       "ep": "Tập 03",
@@ -366,6 +485,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/2266635047226579/"
     },
     {
+      "series": "giacat",
       "channel": "goccay",
       "epNum": 2,
       "ep": "Tập 02",
@@ -376,6 +496,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/2053595991969212/"
     },
     {
+      "series": "giacat",
       "channel": "goccay",
       "epNum": 1,
       "ep": "Tập 01",
@@ -386,6 +507,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/1421232163133137/"
     },
     {
+      "series": "manhba",
       "channel": "xechill",
       "epNum": 1,
       "ep": "Tập 01",
@@ -396,6 +518,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1528202947041414"
     },
     {
+      "series": "manhba",
       "channel": "xechill",
       "epNum": 2,
       "ep": "Tập 02",
@@ -406,6 +529,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1528202947041414"
     },
     {
+      "series": "manhba",
       "channel": "xechill",
       "epNum": 3,
       "ep": "Tập 03",
@@ -416,6 +540,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1528202947041414"
     },
     {
+      "series": "giacat",
       "channel": "goccay",
       "epNum": 4,
       "ep": "Tập 04",
@@ -426,6 +551,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
     },
     {
+      "series": "manhba",
       "channel": "xechill",
       "epNum": 4,
       "ep": "Tập 04",
@@ -436,6 +562,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1528202947041414"
     },
     {
+      "series": "cauca",
       "channel": "nhu",
       "epNum": 5,
       "ep": "Tập 05",
@@ -446,6 +573,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/683605718170621"
     },
     {
+      "series": "traanhitrung",
       "channel": "goctro",
       "epNum": 5,
       "ep": "Tập 05",
@@ -456,6 +584,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1496557503546625"
     },
     {
+      "series": "batbachngat",
       "channel": "boss",
       "epNum": 5,
       "ep": "Tập 05",
@@ -466,6 +595,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1521645491023003"
     },
     {
+      "series": "manhba",
       "channel": "xechill",
       "epNum": 5,
       "ep": "Tập 05",
@@ -476,6 +606,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1528202947041414"
     },
     {
+      "series": "cauca",
       "channel": "nhu",
       "epNum": 6,
       "ep": "Tập 06",
@@ -486,6 +617,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/683605718170621"
     },
     {
+      "series": "traanhitrung",
       "channel": "goctro",
       "epNum": 6,
       "ep": "Tập 06",
@@ -496,6 +628,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1496557503546625"
     },
     {
+      "series": "batbachngat",
       "channel": "boss",
       "epNum": 6,
       "ep": "Tập 06",
@@ -506,6 +639,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1521645491023003"
     },
     {
+      "series": "manhba",
       "channel": "xechill",
       "epNum": 6,
       "ep": "Tập 06",
@@ -516,6 +650,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1528202947041414"
     },
     {
+      "series": "cauca",
       "channel": "nhu",
       "epNum": 7,
       "ep": "Tập 07",
@@ -526,6 +661,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/683605718170621"
     },
     {
+      "series": "traanhitrung",
       "channel": "goctro",
       "epNum": 7,
       "ep": "Tập 07",
@@ -536,6 +672,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1496557503546625"
     },
     {
+      "series": "batbachngat",
       "channel": "boss",
       "epNum": 7,
       "ep": "Tập 07",
@@ -546,6 +683,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1521645491023003"
     },
     {
+      "series": "manhba",
       "channel": "xechill",
       "epNum": 7,
       "ep": "Tập 07",
@@ -556,6 +694,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1528202947041414"
     },
     {
+      "series": "cauca",
       "channel": "nhu",
       "epNum": 8,
       "ep": "Tập 08",
@@ -566,6 +705,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/683605718170621"
     },
     {
+      "series": "traanhitrung",
       "channel": "goctro",
       "epNum": 8,
       "ep": "Tập 08",
@@ -576,6 +716,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1496557503546625"
     },
     {
+      "series": "batbachngat",
       "channel": "boss",
       "epNum": 8,
       "ep": "Tập 08",
@@ -586,6 +727,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1521645491023003"
     },
     {
+      "series": "cauca",
       "channel": "nhu",
       "epNum": 9,
       "ep": "Tập 09",
@@ -596,6 +738,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/683605718170621"
     },
     {
+      "series": "traanhitrung",
       "channel": "goctro",
       "epNum": 9,
       "ep": "Tập 09",
@@ -606,6 +749,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1496557503546625"
     },
     {
+      "series": "batbachngat",
       "channel": "boss",
       "epNum": 9,
       "ep": "Tập 09",
@@ -616,6 +760,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1521645491023003"
     },
     {
+      "series": "cauca",
       "channel": "nhu",
       "epNum": 10,
       "ep": "Tập 10",
@@ -626,6 +771,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/683605718170621"
     },
     {
+      "series": "traanhitrung",
       "channel": "goctro",
       "epNum": 10,
       "ep": "Tập 10",
@@ -636,6 +782,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1496557503546625"
     },
     {
+      "series": "batbachngat",
       "channel": "boss",
       "epNum": 10,
       "ep": "Tập 10",
@@ -646,6 +793,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1521645491023003"
     },
     {
+      "series": "cauca",
       "channel": "nhu",
       "epNum": 11,
       "ep": "Tập 11",
@@ -656,6 +804,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/683605718170621"
     },
     {
+      "series": "traanhitrung",
       "channel": "goctro",
       "epNum": 11,
       "ep": "Tập 11",
@@ -666,6 +815,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1496557503546625"
     },
     {
+      "series": "batbachngat",
       "channel": "boss",
       "epNum": 11,
       "ep": "Tập 11",
@@ -676,6 +826,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1521645491023003"
     },
     {
+      "series": "cauca",
       "channel": "nhu",
       "epNum": 12,
       "ep": "Tập 12",
@@ -686,6 +837,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/683605718170621"
     },
     {
+      "series": "batbachngat",
       "channel": "boss",
       "epNum": 12,
       "ep": "Tập 12",
@@ -696,6 +848,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1521645491023003"
     },
     {
+      "series": "giacat",
       "channel": "goccay",
       "epNum": 15,
       "ep": "Tập 15",
@@ -706,6 +859,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
     },
     {
+      "series": "giacat",
       "channel": "goccay",
       "epNum": 16,
       "ep": "Tập 16",
@@ -716,6 +870,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
     },
     {
+      "series": "giacat",
       "channel": "goccay",
       "epNum": 17,
       "ep": "Tập 17",
@@ -726,6 +881,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
     },
     {
+      "series": "chomsao",
       "channel": "goccay",
       "epNum": 18,
       "ep": "Tập 18",
@@ -736,6 +892,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
     },
     {
+      "series": "chomsao",
       "channel": "goccay",
       "epNum": 19,
       "ep": "Tập 19",
@@ -746,6 +903,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
     },
     {
+      "series": "chomsao",
       "channel": "goccay",
       "epNum": 20,
       "ep": "Tập 20",
