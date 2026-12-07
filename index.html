@@ -140,7 +140,7 @@
       top: 8px;
       z-index: 30;
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 6px;
       background: rgba(14, 21, 38, 0.94);
       backdrop-filter: blur(14px);
@@ -567,7 +567,6 @@
     <nav class="tabs" role="tablist">
       <button class="tab-btn active" data-tab="movies">🎬 Kho Phim</button>
       <button class="tab-btn" data-tab="shopee">🛒 Đồ Cày Phim</button>
-      <button class="tab-btn" data-tab="donate">☕ Ủng Hộ</button>
     </nav>
 
     <!-- TAB 1 (DEFAULT): KHO PHIM 5 KÊNH -->
@@ -606,8 +605,7 @@
           Tiếp động lực để team lồng tiếng ra 15 tập mới mỗi ngày!
         </div>
         <div class="quick-cta-btns">
-          <button class="mini-cta red" id="jumpShopee">🛒 Đồ Cày</button>
-          <button class="mini-cta gold" id="jumpDonate">☕ Trà Đá</button>
+          <button class="mini-cta red" id="jumpShopee">🛒 Đồ Cày Phim</button>
         </div>
       </div>
     </section>
@@ -620,39 +618,11 @@
       <div class="shop-grid" id="shopGrid"></div>
     </section>
 
-    <!-- TAB 3: DONATE VIETQR -->
-    <section id="panel-donate" class="panel">
-      <div class="donate-card">
-        <div class="donate-heading">☕ Mời Team Vũ Trụ Phim Tàu Ly Trà Đá</div>
-        <p class="donate-sub">Mỗi ly trà đá của bạn là động lực để 5 kênh lồng tiếng & vietsub lên sóng đều đặn mỗi ngày!</p>
-        <div class="amount-row" id="amtRow">
-          <button class="amt-btn active" data-amt="0">Tùy tâm</button>
-          <button class="amt-btn" data-amt="10000">10K</button>
-          <button class="amt-btn" data-amt="20000">20K</button>
-          <button class="amt-btn" data-amt="50000">50K</button>
-          <button class="amt-btn" data-amt="100000">100K</button>
-        </div>
-        <div class="qr-wrap">
-          <img id="qrImg" class="qr-img" alt="VietQR Donate" />
-        </div>
-        <div class="bank-box">
-          <div>
-            <div style="color:var(--muted);font-size:12px;" id="bankLabel">Timo (BVBank)</div>
-            <div style="font-weight:800;font-size:15px;letter-spacing:0.5px;" id="accNum">9021367811087</div>
-            <div style="font-size:12px;color:var(--gold);" id="accName">NGUYEN NGOC NAM</div>
-          </div>
-          <button class="copy-btn" id="copyBtn">Copy STK</button>
-        </div>
-      </div>
-    </section>
-
     <footer>
       <div>© 2026 <strong>Vũ Trụ Phim Tàu</strong> • 5 Kênh Hoạt Hình Lồng Tiếng & Vietsub</div>
       <div id="updatedFooter"></div>
     </footer>
   </div>
-
-  <div class="toast" id="toast">Đã sao chép số tài khoản!</div>
 
   <script src="./data.js"></script>
   <script>
@@ -688,13 +658,12 @@
       btn.addEventListener("click", () => switchTab(btn.dataset.tab));
     });
     document.getElementById("jumpShopee").addEventListener("click", () => switchTab("shopee"));
-    document.getElementById("jumpDonate").addEventListener("click", () => switchTab("donate"));
 
     // State + URL deep link (?kenh=nhu&tab=movies)
     const qs = new URLSearchParams(window.location.search);
     let activeChannel = chMap[qs.get("kenh")] ? qs.get("kenh") : "all";
     let activeStatus = "all";
-    if (["movies", "shopee", "donate"].includes(qs.get("tab"))) {
+    if (["movies", "shopee"].includes(qs.get("tab"))) {
       switchTab(qs.get("tab"));
     }
 
@@ -822,39 +791,6 @@
         </div>
       </a>
     `).join("");
-
-    // Donate VietQR
-    const d = cfg.donate;
-    document.getElementById("bankLabel").textContent = d.bankName;
-    document.getElementById("accNum").textContent = d.accountNumber;
-    document.getElementById("accName").textContent = d.accountName;
-
-    function updateQR(amount) {
-      const base = `https://img.vietqr.io/image/${encodeURIComponent(d.bankCode)}-${encodeURIComponent(d.accountNumber)}-compact2.png`;
-      const params = new URLSearchParams({
-        addInfo: d.defaultNote,
-        accountName: d.accountName
-      });
-      if (amount > 0) params.set("amount", String(amount));
-      document.getElementById("qrImg").src = `${base}?${params.toString()}`;
-    }
-    updateQR(0);
-
-    document.querySelectorAll(".amt-btn").forEach(b => {
-      b.addEventListener("click", () => {
-        document.querySelectorAll(".amt-btn").forEach(x => x.classList.remove("active"));
-        b.classList.add("active");
-        updateQR(Number(b.dataset.amt));
-      });
-    });
-
-    document.getElementById("copyBtn").addEventListener("click", () => {
-      navigator.clipboard.writeText(d.accountNumber).then(() => {
-        const t = document.getElementById("toast");
-        t.classList.add("show");
-        setTimeout(() => t.classList.remove("show"), 2000);
-      });
-    });
   </script>
 </body>
 </html>

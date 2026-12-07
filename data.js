@@ -1,21 +1,13 @@
 // =========================================================================
 // VŨ TRỤ PHIM TÀU — TỰ ĐỘNG ĐỒNG BỘ TỪ 5 PAGE FACEBOOK (sync_universe_lp.py)
-// Updated: 07/12/2026 13:35 GMT+7
+// Updated: 07/12/2026 16:53 GMT+7
 // =========================================================================
 
 window.SITE_CONFIG = {
   "brandName": "Vũ Trụ Phim Tàu",
   "tagline": "Kho hoạt hình Trung Quốc lồng tiếng & vietsub từ 5 kênh — Ra 15 tập mới mỗi ngày!",
   "lpUrl": "https://tiemphimgoccay.vercel.app",
-  "updatedAt": "07/12/2026 13:35 GMT+7",
-  "donate": {
-    "bankCode": "TIMO",
-    "bankName": "Timo (BVBank)",
-    "accountNumber": "9021367811087",
-    "accountName": "NGUYEN NGOC NAM",
-    "defaultNote": "Ung ho Vu Tru Phim Tau",
-    "momoPhone": ""
-  },
+  "updatedAt": "07/12/2026 16:53 GMT+7",
   "channels": [
     {
       "id": "goccay",
