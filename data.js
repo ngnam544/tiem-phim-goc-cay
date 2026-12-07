@@ -1,13 +1,13 @@
 // =========================================================================
 // VŨ TRỤ PHIM TÀU — TỰ ĐỘNG ĐỒNG BỘ TỪ 5 PAGE FACEBOOK (sync_universe_lp.py)
-// Updated: 07/12/2026 02:27 GMT+7
+// Updated: 07/12/2026 10:25 GMT+7
 // =========================================================================
 
 window.SITE_CONFIG = {
   "brandName": "Vũ Trụ Phim Tàu",
   "tagline": "Kho hoạt hình Trung Quốc lồng tiếng & vietsub từ 5 kênh — Ra 15 tập mới mỗi ngày!",
   "lpUrl": "https://tiemphimgoccay.vercel.app",
-  "updatedAt": "07/12/2026 02:27 GMT+7",
+  "updatedAt": "07/12/2026 10:25 GMT+7",
   "donate": {
     "bankCode": "TIMO",
     "bankName": "Timo (BVBank)",
@@ -340,6 +340,26 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1528202947041414"
     },
     {
+      "channel": "xechill",
+      "epNum": 2,
+      "ep": "Tập 02",
+      "title": "Mạnh Bà Thức Tỉnh: Bí mật bức thư tuyệt tình 300 năm & màn đối chất trước điện Diêm Vương!",
+      "duration": "01:41",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1528202947041414"
+    },
+    {
+      "channel": "xechill",
+      "epNum": 3,
+      "ep": "Tập 03",
+      "title": "Mạnh Bà Thức Tỉnh: Giao kèo 7 ngày trước điện Diêm Vương & bí mật sau Tam Sinh Thạch!",
+      "duration": "02:20",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1528202947041414"
+    },
+    {
       "channel": "goccay",
       "epNum": 4,
       "ep": "Tập 04",
@@ -378,6 +398,16 @@ window.SITE_CONFIG = {
       "status": "scheduled",
       "isNew": false,
       "fbUrl": "https://www.facebook.com/1521645491023003"
+    },
+    {
+      "channel": "xechill",
+      "epNum": 4,
+      "ep": "Tập 04",
+      "title": "Mạnh Bà Thức Tỉnh: Cú lật kèo chấn động bên Tam Sinh Thạch — Bức thư tuyệt tình là GIẢ MẠO!",
+      "duration": "01:46",
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1528202947041414"
     },
     {
       "channel": "xechill",
