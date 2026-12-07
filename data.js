@@ -1,13 +1,13 @@
 // =========================================================================
 // VŨ TRỤ PHIM TÀU — TỰ ĐỘNG ĐỒNG BỘ TỪ 5 PAGE FACEBOOK (sync_universe_lp.py)
-// Updated: 07/12/2026 16:53 GMT+7
+// Updated: 07/12/2026 17:18 GMT+7
 // =========================================================================
 
 window.SITE_CONFIG = {
   "brandName": "Vũ Trụ Phim Tàu",
   "tagline": "Kho hoạt hình Trung Quốc lồng tiếng & vietsub từ 5 kênh — Ra 15 tập mới mỗi ngày!",
   "lpUrl": "https://tiemphimgoccay.vercel.app",
-  "updatedAt": "07/12/2026 16:53 GMT+7",
+  "updatedAt": "07/12/2026 17:18 GMT+7",
   "channels": [
     {
       "id": "goccay",
@@ -62,32 +62,46 @@ window.SITE_CONFIG = {
   ],
   "shopeeItems": [
     {
-      "title": "Combo Bỏng Ngô Bơ Caramel Cày Phim Đêm (Hũ lớn)",
-      "price": "49.000đ",
-      "tag": "Best Seller",
-      "img": "https://images.unsplash.com/photo-1578849278619-e73505e9610f?auto=format&fit=crop&w=500&q=80",
-      "url": "https://shopee.vn/"
-    },
-    {
-      "title": "Giá Đỡ Điện Thoại Kẹp Đầu Giường Xoay 360°",
-      "price": "65.000đ",
-      "tag": "Cày Phim Đã",
-      "img": "https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=500&q=80",
-      "url": "https://shopee.vn/"
-    },
-    {
-      "title": "Tai Nghe Bluetooth Chống Ồn Đeo Nằm Không Đau Tai",
-      "price": "149.000đ",
+      "title": "Bỏng Ngô Mỹ Vị Caramel Túi To 500g - Bắp Rạp Phim",
+      "price": "20.494đ",
       "tag": "Deal Xtra",
-      "img": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=500&q=80",
-      "url": "https://shopee.vn/"
+      "img": "./assets/shop_1.webp",
+      "url": "https://s.shopee.vn/7fbyYL35Uq"
     },
     {
-      "title": "Khô Gà Lá Chanh Siêu Giòn 500g Ăn Vặt Xả Stress",
-      "price": "79.000đ",
+      "title": "Khô Gà Lá Chanh Bơ Tỏi Cô Diệp Food Hũ 500g - 1kg",
+      "price": "86.400đ",
+      "tag": "Deal Xtra",
+      "img": "./assets/shop_2.webp",
+      "url": "https://s.shopee.vn/8AYF9J5CI8"
+    },
+    {
+      "title": "Giá Đỡ Điện Thoại Kẹp Đầu Giường HSON Xoay 360°",
+      "price": "36.000đ",
+      "tag": "Bán chạy",
+      "img": "./assets/shop_3.webp",
+      "url": "https://s.shopee.vn/1BOUoUquJ7"
+    },
+    {
+      "title": "Tai Nghe Ngủ Vô Hình B13 Bluetooth 5.3 Nằm Không Đau",
+      "price": "36.260đ",
       "tag": "Hot",
-      "img": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=500&q=80",
-      "url": "https://shopee.vn/"
+      "img": "./assets/shop_4.webp",
+      "url": "https://s.shopee.vn/7pvOkmlY9N"
+    },
+    {
+      "title": "Combo Bánh Tráng Phơi Sương Muối Sặc Sốt Tắc Ăn Vặt",
+      "price": "19.750đ",
+      "tag": "Deal Xtra",
+      "img": "./assets/shop_5.webp",
+      "url": "https://s.shopee.vn/5AudZvctJ9"
+    },
+    {
+      "title": "Ly Giữ Nhiệt Coffee 530ml Inox 316 Phủ Sứ TUHUHOUSE",
+      "price": "160.000đ",
+      "tag": "Bán chạy",
+      "img": "./assets/shop_6.webp",
+      "url": "https://s.shopee.vn/5qAKNC5NHA"
     }
   ],
   "episodes": [
