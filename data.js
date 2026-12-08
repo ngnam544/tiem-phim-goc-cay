@@ -1,13 +1,13 @@
 // =========================================================================
 // VŨ TRỤ PHIM TÀU — TỰ ĐỘNG ĐỒNG BỘ TỪ 5 PAGE FACEBOOK (sync_universe_lp.py)
-// Updated: 07/12/2026 17:28 GMT+7
+// Updated: 08/12/2026 22:59 GMT+7
 // =========================================================================
 
 window.SITE_CONFIG = {
   "brandName": "Vũ Trụ Phim Tàu",
   "tagline": "Kho hoạt hình Trung Quốc lồng tiếng & vietsub tuyển chọn — Cập nhật tập mới mỗi ngày!",
   "lpUrl": "https://tiemphimgoccay.vercel.app",
-  "updatedAt": "07/12/2026 17:28 GMT+7",
+  "updatedAt": "08/12/2026 22:59 GMT+7",
   "series": [
     {
       "id": "manhba",
@@ -199,6 +199,248 @@ window.SITE_CONFIG = {
   ],
   "episodes": [
     {
+      "series": "batbachngat",
+      "channel": "boss",
+      "epNum": 9,
+      "ep": "Tập 09",
+      "title": "Giai thoại món Vịt Xào Tiết trứ danh: Từ pha lỡ tay run cầm cập tới đặc sản tiến vua!",
+      "duration": "01:14",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/2662908050801503/"
+    },
+    {
+      "series": "cauca",
+      "channel": "nhu",
+      "epNum": 9,
+      "ep": "Tập 09",
+      "title": "Hỏa Hỏa đi ăn khuya bị gã say xỉn quấy rối và pha giải cứu mãn nhãn của Cẩu Ca!",
+      "duration": "01:12",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/2032783920733749/"
+    },
+    {
+      "series": "manhba",
+      "channel": "xechill",
+      "epNum": 4,
+      "ep": "Tập 04",
+      "title": "Mạnh Bà Thức Tỉnh: Cú lật kèo chấn động bên Tam Sinh Thạch — Bức thư tuyệt tình là GIẢ MẠO!",
+      "duration": "01:46",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1146806458262575/"
+    },
+    {
+      "series": "batbachngat",
+      "channel": "boss",
+      "epNum": 8,
+      "ep": "Tập 08",
+      "title": "Đuôi cá sấu hầm ăn có vị gì? Sự thật bất ngờ khiến dân sành ăn Quảng Đông mê mẩn!",
+      "duration": "01:05",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/2726670831119956/"
+    },
+    {
+      "series": "traanhitrung",
+      "channel": "goctro",
+      "epNum": 8,
+      "ep": "Tập 08",
+      "title": "Đang thả thính lãng mạn dưới trăng thì bị hội bạn thân nhảy vào phá đám cực gắt!",
+      "duration": "00:39",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1788617475559779/"
+    },
+    {
+      "series": "cauca",
+      "channel": "nhu",
+      "epNum": 8,
+      "ep": "Tập 08",
+      "title": "Hỏa Hỏa tưởng Cẩu Ca yêu lâu hết quan tâm, ai ngờ anh âm thầm mua luôn công ty và chuyên cơ riêng!",
+      "duration": "00:58",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/2073972233316007/"
+    },
+    {
+      "series": "giacat",
+      "channel": "goccay",
+      "epNum": 4,
+      "ep": "Tập 04",
+      "title": "Bài test Người Giả trong lớp học! Trả lời sai 1 trend là lộ nguyên hình ngay",
+      "duration": "01:04",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1582545716929100/"
+    },
+    {
+      "series": "manhba",
+      "channel": "xechill",
+      "epNum": 3,
+      "ep": "Tập 03",
+      "title": "Mạnh Bà Thức Tỉnh: Giao kèo 7 ngày trước điện Diêm Vương & bí mật sau Tam Sinh Thạch!",
+      "duration": "02:20",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1477070314637979/"
+    },
+    {
+      "series": "batbachngat",
+      "channel": "boss",
+      "epNum": 7,
+      "ep": "Tập 07",
+      "title": "Sự thật khoa học gây sốc: Tại sao ăn ngập thịt thỏ mỗi ngày vẫn bị suy kiệt vì thiếu chất?",
+      "duration": "01:16",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/2453029268837792/"
+    },
+    {
+      "series": "traanhitrung",
+      "channel": "goctro",
+      "epNum": 7,
+      "ep": "Tập 07",
+      "title": "100% ai cũng từng gặp: Hí hửng khoe clip cười bể bụng mà mặt đứa bạn lạnh tanh!",
+      "duration": "00:31",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/2681714868931203/"
+    },
+    {
+      "series": "cauca",
+      "channel": "nhu",
+      "epNum": 7,
+      "ep": "Tập 07",
+      "title": "Đàn ông chê phụ nữ hám tiền? Nghe Cẩu Ca phản pháo 60 giây khiến cả mạng vỗ tay rần rần!",
+      "duration": "01:24",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1160711966362696/"
+    },
+    {
+      "series": "giacat",
+      "channel": "goccay",
+      "epNum": 17,
+      "ep": "Tập 17",
+      "title": "Thèm trà sữa mà cả lớp Thần Tiên ép Bò Thần vắt sữa tươi phục vụ tận nơi!",
+      "duration": "00:53",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1491567326273333/"
+    },
+    {
+      "series": "manhba",
+      "channel": "xechill",
+      "epNum": 2,
+      "ep": "Tập 02",
+      "title": "Mạnh Bà Thức Tỉnh: Bí mật bức thư tuyệt tình 300 năm & màn đối chất trước điện Diêm Vương!",
+      "duration": "01:41",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1674755894021157/"
+    },
+    {
+      "series": "batbachngat",
+      "channel": "boss",
+      "epNum": 6,
+      "ep": "Tập 06",
+      "title": "Đậu cô ve, đậu que hay đậu bốn mùa? Sự thật hài hước vì sao nó bị gọi là \"đậu non\"!",
+      "duration": "01:10",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1842122743687323/"
+    },
+    {
+      "series": "traanhitrung",
+      "channel": "goctro",
+      "epNum": 6,
+      "ep": "Tập 06",
+      "title": "Khoảnh khắc tình anh em chấm hết: Thầy gọi xung phong lên bảng và bàn tay phản bội!",
+      "duration": "00:25",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1807687940526386/"
+    },
+    {
+      "series": "cauca",
+      "channel": "nhu",
+      "epNum": 6,
+      "ep": "Tập 06",
+      "title": "Đưa bạn trai tổng tài về quê ăn Tết, bà nội tưởng thợ sửa nhà kính bắt thay đồ lao động!",
+      "duration": "01:15",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1557148059794034/"
+    },
+    {
+      "series": "giacat",
+      "channel": "goccay",
+      "epNum": 16,
+      "ep": "Tập 16",
+      "title": "Phó bản Người Giả: Bắt bài 3 kẻ giả mạo nhờ quy tắc ngầm của dân chơi xếp hạt!",
+      "duration": "00:47",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/2240388636515429/"
+    },
+    {
+      "series": "manhba",
+      "channel": "xechill",
+      "epNum": 1,
+      "ep": "Tập 01",
+      "title": "Mạnh Bà Thức Tỉnh: Chờ 300 năm bên cầu Nại Hà, cuối cùng cũng gặp lại kẻ phụ tình!",
+      "duration": "02:28",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1854222489048016/"
+    },
+    {
+      "series": "batbachngat",
+      "channel": "boss",
+      "epNum": 5,
+      "ep": "Tập 05",
+      "title": "Sự thật gây sốc: Cây chuối cao 4-5 mét thực chất là thực vật thân thảo (cỏ) khổng lồ!",
+      "duration": "01:21",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/2156841595000964/"
+    },
+    {
+      "series": "traanhitrung",
+      "channel": "goctro",
+      "epNum": 5,
+      "ep": "Tập 05",
+      "title": "Một đứa dám giảng, một đứa dám nghe — và câu phán chí mạng của học bá lớp trưởng!",
+      "duration": "00:38",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/4443007652619218/"
+    },
+    {
+      "series": "cauca",
+      "channel": "nhu",
+      "epNum": 5,
+      "ep": "Tập 05",
+      "title": "Cô em họ giả vờ tăng ca, giả vờ trẹo chân đòi anh họ đưa về và chiêu phản đòn khét lẹt của Hỏa Hỏa!",
+      "duration": "01:14",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/3345894785799759/"
+    },
+    {
+      "series": "giacat",
+      "channel": "goccay",
+      "epNum": 15,
+      "ep": "Tập 15",
+      "title": "Học sinh mới giả vờ trà xanh vu oan Tiểu Đậu giữa lớp và màn bảo kê cực gắt của dàn Thần Tiên!",
+      "duration": "01:08",
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1478674974412973/"
+    },
+    {
       "series": "asi",
       "channel": "xechill",
       "epNum": 4,
@@ -261,7 +503,7 @@ window.SITE_CONFIG = {
       "title": "Đi đo thân nhiệt mà diễn sâu như sắp hy sinh vì nhau, và pha chốt hạ không ai ngờ tới!",
       "duration": "01:21",
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1837588734055058/"
     },
     {
@@ -272,7 +514,7 @@ window.SITE_CONFIG = {
       "title": "\"Bào ngư bản bình dân\": Sinh vật hóa thạch sống 400 triệu năm nhất quyết không chịu tiến hóa!",
       "duration": "01:06",
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1604522665032153/"
     },
     {
@@ -283,7 +525,7 @@ window.SITE_CONFIG = {
       "title": "Khoảnh khắc ê chề nhất đời học sinh: Đi nhà tắm hơi công cộng gặp ngay thầy chủ nhiệm!",
       "duration": "00:42",
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/41850056677926320/"
     },
     {
@@ -294,7 +536,7 @@ window.SITE_CONFIG = {
       "title": "Đi du lịch gặp ngay cậu bạn thân khác giới thích ra vẻ, xem Cẩu Ca xử lý ngọt xớt!",
       "duration": "01:00",
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1537797454837716/"
     },
     {
@@ -305,7 +547,7 @@ window.SITE_CONFIG = {
       "title": "Bị mách mang cả kho đồ ăn vặt vào lớp, lên phòng Hiệu Trưởng và cú quay xe cực khét!",
       "duration": "00:50",
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1470251954529977/"
     },
     {
@@ -316,7 +558,7 @@ window.SITE_CONFIG = {
       "title": "Bạn có biết tại sao Alibaba lại đọc \"Vừng ơi mở ra\" mà không phải hạt đậu hay hạt ngô?",
       "duration": "00:54",
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/2377621186368251/"
     },
     {
@@ -327,7 +569,7 @@ window.SITE_CONFIG = {
       "title": "Cả hội con trai thi nhau ra chiêu dỗ bạn nữ khóc và cái kết cười ra nước mắt!",
       "duration": "01:02",
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/2039417800109452/"
     },
     {
@@ -338,7 +580,7 @@ window.SITE_CONFIG = {
       "title": "Nhân viên bán hàng mỉa mai khách là hạ đẳng, ai ngờ đó chính là Chủ tịch tập đoàn!",
       "duration": "01:09",
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1193380230029843/"
     },
     {
@@ -349,7 +591,7 @@ window.SITE_CONFIG = {
       "title": "Trải nghiệm làm shipper order hộ ở lớp Thần Tiên: Được tặng hẳn bảo bối Long Cung!",
       "duration": "00:40",
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/2031340574208959/"
     },
     {
@@ -360,7 +602,7 @@ window.SITE_CONFIG = {
       "title": "Chị em học ngay tuyệt chiêu trị mấy ông hay chê bai con gái của Tiểu Linh Đang!",
       "duration": "00:50",
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/2410167859721102/"
     },
     {
@@ -371,7 +613,7 @@ window.SITE_CONFIG = {
       "title": "Kiến thức mong bạn không bao giờ phải dùng: Xử lý thế nào khi ăn bị nghẹn hóc dị vật?",
       "duration": "00:53",
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1180673908151231/"
     },
     {
@@ -382,7 +624,7 @@ window.SITE_CONFIG = {
       "title": "Khi thầy gọi lên giảng bài mà diễn y chang streamer livestream chốt đơn: 3-2-1 lên link!",
       "duration": "01:14",
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/2390358434834280/"
     },
     {
@@ -393,7 +635,7 @@ window.SITE_CONFIG = {
       "title": "Mẹ chồng dắt thanh mai trúc mã trà xanh về nhà và pha vả mặt đỉnh cao của Cẩu Ca!",
       "duration": "01:05",
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/2104142356935983/"
     },
     {
@@ -404,7 +646,7 @@ window.SITE_CONFIG = {
       "title": "Khổ hình loài người khiến thần tiên cấp max cũng phải quỳ gối xin tha!",
       "duration": "00:29",
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1627995591860498/"
     },
     {
@@ -509,94 +751,6 @@ window.SITE_CONFIG = {
     {
       "series": "manhba",
       "channel": "xechill",
-      "epNum": 1,
-      "ep": "Tập 01",
-      "title": "Mạnh Bà Thức Tỉnh: Chờ 300 năm bên cầu Nại Hà, cuối cùng cũng gặp lại kẻ phụ tình!",
-      "duration": "02:28",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/1528202947041414"
-    },
-    {
-      "series": "manhba",
-      "channel": "xechill",
-      "epNum": 2,
-      "ep": "Tập 02",
-      "title": "Mạnh Bà Thức Tỉnh: Bí mật bức thư tuyệt tình 300 năm & màn đối chất trước điện Diêm Vương!",
-      "duration": "01:41",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/1528202947041414"
-    },
-    {
-      "series": "manhba",
-      "channel": "xechill",
-      "epNum": 3,
-      "ep": "Tập 03",
-      "title": "Mạnh Bà Thức Tỉnh: Giao kèo 7 ngày trước điện Diêm Vương & bí mật sau Tam Sinh Thạch!",
-      "duration": "02:20",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/1528202947041414"
-    },
-    {
-      "series": "giacat",
-      "channel": "goccay",
-      "epNum": 4,
-      "ep": "Tập 04",
-      "title": "Bài test Người Giả trong lớp học! Trả lời sai 1 trend là lộ nguyên hình ngay",
-      "duration": "01:04",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
-    },
-    {
-      "series": "manhba",
-      "channel": "xechill",
-      "epNum": 4,
-      "ep": "Tập 04",
-      "title": "Mạnh Bà Thức Tỉnh: Cú lật kèo chấn động bên Tam Sinh Thạch — Bức thư tuyệt tình là GIẢ MẠO!",
-      "duration": "01:46",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/1528202947041414"
-    },
-    {
-      "series": "cauca",
-      "channel": "nhu",
-      "epNum": 5,
-      "ep": "Tập 05",
-      "title": "Cô em họ giả vờ tăng ca, giả vờ trẹo chân đòi anh họ đưa về và chiêu phản đòn khét lẹt của Hỏa Hỏa!",
-      "duration": "01:14",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/683605718170621"
-    },
-    {
-      "series": "traanhitrung",
-      "channel": "goctro",
-      "epNum": 5,
-      "ep": "Tập 05",
-      "title": "Một đứa dám giảng, một đứa dám nghe — và câu phán chí mạng của học bá lớp trưởng!",
-      "duration": "00:38",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/1496557503546625"
-    },
-    {
-      "series": "batbachngat",
-      "channel": "boss",
-      "epNum": 5,
-      "ep": "Tập 05",
-      "title": "Sự thật gây sốc: Cây chuối cao 4-5 mét thực chất là thực vật thân thảo (cỏ) khổng lồ!",
-      "duration": "01:21",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/1521645491023003"
-    },
-    {
-      "series": "manhba",
-      "channel": "xechill",
       "epNum": 5,
       "ep": "Tập 05",
       "title": "Mạnh Bà Thức Tỉnh: Lộ thân phận chấn động của nam tử tóc trắng — từng là Thanh Hư Chân Quân giám sát Tam Giới!",
@@ -604,39 +758,6 @@ window.SITE_CONFIG = {
       "status": "scheduled",
       "isNew": false,
       "fbUrl": "https://www.facebook.com/1528202947041414"
-    },
-    {
-      "series": "cauca",
-      "channel": "nhu",
-      "epNum": 6,
-      "ep": "Tập 06",
-      "title": "Đưa bạn trai tổng tài về quê ăn Tết, bà nội tưởng thợ sửa nhà kính bắt thay đồ lao động!",
-      "duration": "01:15",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/683605718170621"
-    },
-    {
-      "series": "traanhitrung",
-      "channel": "goctro",
-      "epNum": 6,
-      "ep": "Tập 06",
-      "title": "Khoảnh khắc tình anh em chấm hết: Thầy gọi xung phong lên bảng và bàn tay phản bội!",
-      "duration": "00:25",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/1496557503546625"
-    },
-    {
-      "series": "batbachngat",
-      "channel": "boss",
-      "epNum": 6,
-      "ep": "Tập 06",
-      "title": "Đậu cô ve, đậu que hay đậu bốn mùa? Sự thật hài hước vì sao nó bị gọi là \"đậu non\"!",
-      "duration": "01:10",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/1521645491023003"
     },
     {
       "series": "manhba",
@@ -650,39 +771,6 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1528202947041414"
     },
     {
-      "series": "cauca",
-      "channel": "nhu",
-      "epNum": 7,
-      "ep": "Tập 07",
-      "title": "Đàn ông chê phụ nữ hám tiền? Nghe Cẩu Ca phản pháo 60 giây khiến cả mạng vỗ tay rần rần!",
-      "duration": "01:24",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/683605718170621"
-    },
-    {
-      "series": "traanhitrung",
-      "channel": "goctro",
-      "epNum": 7,
-      "ep": "Tập 07",
-      "title": "100% ai cũng từng gặp: Hí hửng khoe clip cười bể bụng mà mặt đứa bạn lạnh tanh!",
-      "duration": "00:31",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/1496557503546625"
-    },
-    {
-      "series": "batbachngat",
-      "channel": "boss",
-      "epNum": 7,
-      "ep": "Tập 07",
-      "title": "Sự thật khoa học gây sốc: Tại sao ăn ngập thịt thỏ mỗi ngày vẫn bị suy kiệt vì thiếu chất?",
-      "duration": "01:16",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/1521645491023003"
-    },
-    {
       "series": "manhba",
       "channel": "xechill",
       "epNum": 7,
@@ -694,50 +782,6 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1528202947041414"
     },
     {
-      "series": "cauca",
-      "channel": "nhu",
-      "epNum": 8,
-      "ep": "Tập 08",
-      "title": "Hỏa Hỏa tưởng Cẩu Ca yêu lâu hết quan tâm, ai ngờ anh âm thầm mua luôn công ty và chuyên cơ riêng!",
-      "duration": "00:58",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/683605718170621"
-    },
-    {
-      "series": "traanhitrung",
-      "channel": "goctro",
-      "epNum": 8,
-      "ep": "Tập 08",
-      "title": "Đang thả thính lãng mạn dưới trăng thì bị hội bạn thân nhảy vào phá đám cực gắt!",
-      "duration": "00:39",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/1496557503546625"
-    },
-    {
-      "series": "batbachngat",
-      "channel": "boss",
-      "epNum": 8,
-      "ep": "Tập 08",
-      "title": "Đuôi cá sấu hầm ăn có vị gì? Sự thật bất ngờ khiến dân sành ăn Quảng Đông mê mẩn!",
-      "duration": "01:05",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/1521645491023003"
-    },
-    {
-      "series": "cauca",
-      "channel": "nhu",
-      "epNum": 9,
-      "ep": "Tập 09",
-      "title": "Hỏa Hỏa đi ăn khuya bị gã say xỉn quấy rối và pha giải cứu mãn nhãn của Cẩu Ca!",
-      "duration": "01:12",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/683605718170621"
-    },
-    {
       "series": "traanhitrung",
       "channel": "goctro",
       "epNum": 9,
@@ -747,17 +791,6 @@ window.SITE_CONFIG = {
       "status": "scheduled",
       "isNew": false,
       "fbUrl": "https://www.facebook.com/1496557503546625"
-    },
-    {
-      "series": "batbachngat",
-      "channel": "boss",
-      "epNum": 9,
-      "ep": "Tập 09",
-      "title": "Giai thoại món Vịt Xào Tiết trứ danh: Từ pha lỡ tay run cầm cập tới đặc sản tiến vua!",
-      "duration": "01:14",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/1521645491023003"
     },
     {
       "series": "cauca",
@@ -846,39 +879,6 @@ window.SITE_CONFIG = {
       "status": "scheduled",
       "isNew": false,
       "fbUrl": "https://www.facebook.com/1521645491023003"
-    },
-    {
-      "series": "giacat",
-      "channel": "goccay",
-      "epNum": 15,
-      "ep": "Tập 15",
-      "title": "Học sinh mới giả vờ trà xanh vu oan Tiểu Đậu giữa lớp và màn bảo kê cực gắt của dàn Thần Tiên!",
-      "duration": "01:08",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
-    },
-    {
-      "series": "giacat",
-      "channel": "goccay",
-      "epNum": 16,
-      "ep": "Tập 16",
-      "title": "Phó bản Người Giả: Bắt bài 3 kẻ giả mạo nhờ quy tắc ngầm của dân chơi xếp hạt!",
-      "duration": "00:47",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
-    },
-    {
-      "series": "giacat",
-      "channel": "goccay",
-      "epNum": 17,
-      "ep": "Tập 17",
-      "title": "Thèm trà sữa mà cả lớp Thần Tiên ép Bò Thần vắt sữa tươi phục vụ tận nơi!",
-      "duration": "00:53",
-      "status": "scheduled",
-      "isNew": false,
-      "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
     },
     {
       "series": "chomsao",
