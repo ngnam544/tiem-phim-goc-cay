@@ -1,13 +1,13 @@
 // =========================================================================
 // VŨ TRỤ PHIM TÀU — TỰ ĐỘNG ĐỒNG BỘ TỪ 5 PAGE FACEBOOK (sync_universe_lp.py)
-// Updated: 15/12/2026 21:41 GMT+7
+// Updated: 15/12/2026 23:59 GMT+7
 // =========================================================================
 
 window.SITE_CONFIG = {
   "brandName": "Vũ Trụ Phim Tàu",
   "tagline": "Kho hoạt hình Trung Quốc lồng tiếng tuyển chọn — Cập nhật tập mới & Phần 2 mỗi tối!",
   "lpUrl": "https://tiemphimgoccay.vercel.app",
-  "updatedAt": "15/12/2026 21:41 GMT+7",
+  "updatedAt": "15/12/2026 23:59 GMT+7",
   "series": [
     {
       "id": "batbachngat",
@@ -32,6 +32,30 @@ window.SITE_CONFIG = {
       "channelName": "Góc Nhà của Như",
       "schedule": "18:30 mỗi tối",
       "fbUrl": "https://www.facebook.com/683605718170621"
+    },
+    {
+      "id": "giaima",
+      "name": "Giải Mã Cơ Thể & Đời Sống",
+      "shortName": "Giải Mã 9:16",
+      "genre": "Khoa Học Vui",
+      "desc": "Giải mã những bí ẩn hài hước bên trong cơ thể người & kiến thức sinh tồn mỗi tối!",
+      "poster": "./assets/poster_giaima.jpg",
+      "channel": "goccay",
+      "channelName": "Tiệm Phim Góc Cây",
+      "schedule": "18:00 mỗi tối",
+      "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
+    },
+    {
+      "id": "codai",
+      "name": "Bí Mật Hoàng Cung Cổ Đại",
+      "shortName": "Bí Mật Cổ Đại",
+      "genre": "Lịch Sử Vui",
+      "desc": "Giải mã những luật ngầm, dòng họ & chuyện thâm cung kỳ thú thời phong kiến!",
+      "poster": "./assets/poster_codai.jpg",
+      "channel": "xechill",
+      "channelName": "Góc Cổ Trang 3D",
+      "schedule": "19:35 mỗi tối",
+      "fbUrl": "https://www.facebook.com/1528202947041414"
     },
     {
       "id": "quaidam",
@@ -121,17 +145,17 @@ window.SITE_CONFIG = {
   "channelDefaultSeries": {
     "boss": "batbachngat",
     "nhu": "cauca",
-    "goccay": "quaidam",
+    "goccay": "giaima",
     "goctro": "traanhitrung",
-    "xechill": "latkeo"
+    "xechill": "codai"
   },
   "channels": [
     {
       "id": "goccay",
       "name": "Tiệm Phim Gốc Cây",
       "shortName": "Gốc Cây",
-      "series": "Quái Đàm Đêm Khuya • Trường Học Thần Tiên",
-      "genre": "Kinh Dị • Bí Ẩn",
+      "series": "Giải Mã Cơ Thể 9:16 • Quái Đàm • Thần Tiên",
+      "genre": "Khoa Học Vui • Bí Ẩn",
       "schedule": "18:00 mỗi tối",
       "avatar": "./assets/ch_goccay.jpg",
       "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
@@ -170,8 +194,8 @@ window.SITE_CONFIG = {
       "id": "xechill",
       "name": "Góc Cổ Trang 3D",
       "shortName": "Cổ Trang",
-      "series": "Trọng Sinh Đọc Tâm • Mạnh Bà 3D",
-      "genre": "Lật Kèo • Cổ Trang",
+      "series": "Bí Mật Hoàng Cung Cổ Đại • Trọng Sinh",
+      "genre": "Lịch Sử Vui • Cổ Trang",
       "schedule": "19:35 mỗi tối",
       "avatar": "./assets/ch_xechill.jpg",
       "fbUrl": "https://www.facebook.com/1528202947041414"
@@ -229,7 +253,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 03",
       "title": "Cả nhà nghe lén tiếng lòng ác nữ",
       "duration": "00:33",
-      "views": 0,
+      "views": 54,
       "status": "published",
       "isNew": true,
       "fbUrl": "https://www.facebook.com/reel/2253063088924097/"
@@ -241,7 +265,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 14",
       "title": "Thánh nhắc cô giao bài tập — Cô giáo đã quên cả tiết học lẫn bài tập về nhà mà vẫn có đứa giơ tay nhắc, thời đi học lớp bạn có nhân vật này không?",
       "duration": "00:26",
-      "views": 0,
+      "views": 172,
       "status": "published",
       "isNew": true,
       "fbUrl": "https://www.facebook.com/reel/4573834779539592/"
@@ -253,7 +277,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 04",
       "title": "Hai người trên sofa là ai — Đang đứng ngay trong nhà mà mẹ gọi hỏi sao chưa về, mở ảnh mẹ gửi xong bạn sẽ chạy ra cửa hay trốn vào phòng?",
       "duration": "00:30",
-      "views": 0,
+      "views": 266,
       "status": "published",
       "isNew": true,
       "fbUrl": "https://www.facebook.com/reel/1195132369637322/"
@@ -265,7 +289,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 15",
       "title": "Cách giảm cân không tốn giọt mồ hôi",
       "duration": "00:20",
-      "views": 0,
+      "views": 182,
       "status": "published",
       "isNew": true,
       "fbUrl": "https://www.facebook.com/reel/1494185272649013/"
@@ -277,7 +301,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 14",
       "title": "Hải sản tự ăn não chính mình",
       "duration": "00:31",
-      "views": 0,
+      "views": 267,
       "status": "published",
       "isNew": true,
       "fbUrl": "https://www.facebook.com/reel/1854915689083059/"
@@ -289,7 +313,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 13",
       "title": "Cuộc hẹn trong chảo — Nhìn đĩa xào hẹ này, bạn đoán mấy miếng màu cam là gì?",
       "duration": "00:33",
-      "views": 1170,
+      "views": 1171,
       "status": "published",
       "isNew": true,
       "fbUrl": "https://www.facebook.com/reel/1461001952846752/"
@@ -1135,7 +1159,7 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/2266635047226579/"
     },
     {
-      "series": "giacat",
+      "series": "giaima",
       "channel": "goccay",
       "epNum": 2,
       "ep": "Tập 02",
@@ -1157,6 +1181,66 @@ window.SITE_CONFIG = {
       "status": "published",
       "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1421232163133137/"
+    },
+    {
+      "series": "giaima",
+      "channel": "goccay",
+      "epNum": 3,
+      "ep": "Tập 03",
+      "title": "Vì sao xì hơi to không thối, xì ngầm lại thối",
+      "duration": "00:34",
+      "views": 0,
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
+    },
+    {
+      "series": "cauca",
+      "channel": "nhu",
+      "epNum": 16,
+      "ep": "Tập 16",
+      "title": "Tổng tài đi guốc gãy hộ bạn gái",
+      "duration": "00:25",
+      "views": 0,
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/683605718170621"
+    },
+    {
+      "series": "traanhitrung",
+      "channel": "goctro",
+      "epNum": 15,
+      "ep": "Tập 15",
+      "title": "Nói sự thật làm tổn thương bạn cùng lớp",
+      "duration": "00:23",
+      "views": 0,
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1496557503546625"
+    },
+    {
+      "series": "codai",
+      "channel": "xechill",
+      "epNum": 1,
+      "ep": "Tập 01",
+      "title": "Bí mật Hoàng đế ban Họ và Quý tộc đổi Họ trốn truy nã",
+      "duration": "00:26",
+      "views": 0,
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1528202947041414"
+    },
+    {
+      "series": "batbachngat",
+      "channel": "boss",
+      "epNum": 15,
+      "ep": "Tập 15",
+      "title": "Vì sao cứ ăn cay là đau bụng",
+      "duration": "00:34",
+      "views": 0,
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1521645491023003"
     }
   ]
 };
