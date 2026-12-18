@@ -1,13 +1,13 @@
 // =========================================================================
 // VŨ TRỤ PHIM TÀU — TỰ ĐỘNG ĐỒNG BỘ TỪ 5 PAGE FACEBOOK (sync_universe_lp.py)
-// Updated: 18/12/2026 13:28 GMT+7
+// Updated: 18/12/2026 13:29 GMT+7
 // =========================================================================
 
 window.SITE_CONFIG = {
   "brandName": "Vũ Trụ Phim Tàu",
   "tagline": "Kho hoạt hình Trung Quốc lồng tiếng tuyển chọn — Cập nhật tập mới & Phần 2 mỗi tối!",
   "lpUrl": "https://tiemphimgoccay.vercel.app",
-  "updatedAt": "18/12/2026 13:28 GMT+7",
+  "updatedAt": "18/12/2026 13:29 GMT+7",
   "series": [
     {
       "id": "batbachngat",
@@ -259,10 +259,10 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/reel/3146806622331098/"
     },
     {
-      "series": "latkeo",
+      "series": "codai",
       "channel": "xechill",
-      "epNum": 4,
-      "ep": "Tập 04",
+      "epNum": 2,
+      "ep": "Tập 02",
       "title": "Phần 2: Gia tộc Tư Mã xẻ chữ trốn nạn & Cách dân thường xưa tự chế ra Họ",
       "duration": "00:33",
       "views": 4,
@@ -1339,10 +1339,10 @@ window.SITE_CONFIG = {
       "fbUrl": "https://www.facebook.com/1496557503546625"
     },
     {
-      "series": "latkeo",
+      "series": "codai",
       "channel": "xechill",
-      "epNum": 5,
-      "ep": "Tập 05",
+      "epNum": 3,
+      "ep": "Tập 03",
       "title": "Vì sao người xưa gọi đãi tiệc là Chủ Đông, hết tiền là Hít gió Tây Bắc, mua đồ là Mua Đông Tây",
       "duration": "00:28",
       "views": 0,
