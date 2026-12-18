@@ -1,13 +1,13 @@
 // =========================================================================
 // VŨ TRỤ PHIM TÀU — TỰ ĐỘNG ĐỒNG BỘ TỪ 5 PAGE FACEBOOK (sync_universe_lp.py)
-// Updated: 15/12/2026 23:59 GMT+7
+// Updated: 18/12/2026 13:28 GMT+7
 // =========================================================================
 
 window.SITE_CONFIG = {
   "brandName": "Vũ Trụ Phim Tàu",
   "tagline": "Kho hoạt hình Trung Quốc lồng tiếng tuyển chọn — Cập nhật tập mới & Phần 2 mỗi tối!",
   "lpUrl": "https://tiemphimgoccay.vercel.app",
-  "updatedAt": "15/12/2026 23:59 GMT+7",
+  "updatedAt": "18/12/2026 13:28 GMT+7",
   "series": [
     {
       "id": "batbachngat",
@@ -247,15 +247,135 @@ window.SITE_CONFIG = {
   ],
   "episodes": [
     {
+      "series": "batbachngat",
+      "channel": "boss",
+      "epNum": 16,
+      "ep": "Tập 16",
+      "title": "Sá sùng biển đắt hơn bào ngư nhưng phải chịu cực hình thọc que lộn ruột",
+      "duration": "00:40",
+      "views": 8,
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/3146806622331098/"
+    },
+    {
+      "series": "latkeo",
+      "channel": "xechill",
+      "epNum": 4,
+      "ep": "Tập 04",
+      "title": "Phần 2: Gia tộc Tư Mã xẻ chữ trốn nạn & Cách dân thường xưa tự chế ra Họ",
+      "duration": "00:33",
+      "views": 4,
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1739375177975611/"
+    },
+    {
+      "series": "traanhitrung",
+      "channel": "goctro",
+      "epNum": 16,
+      "ep": "Tập 16",
+      "title": "Những câu nói bất hủ của giáo viên khiến học sinh muốn xỉu",
+      "duration": "00:28",
+      "views": 450,
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1161600083436503/"
+    },
+    {
+      "series": "cauca",
+      "channel": "nhu",
+      "epNum": 17,
+      "ep": "Tập 17",
+      "title": "Đau bụng vẫn thèm mua váy, Hỏa Hỏa bắt Cẩu Ca mặc thử đầm đỏ giữa shop",
+      "duration": "00:29",
+      "views": 270,
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/2206727296936870/"
+    },
+    {
+      "series": "giaima",
+      "channel": "goccay",
+      "epNum": 4,
+      "ep": "Tập 04",
+      "title": "Phần 2: Giải mã thủ phạm xì ngầm & tuyệt kỹ hãm phanh trong thang máy",
+      "duration": "00:22",
+      "views": 280,
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1072918575823101/"
+    },
+    {
+      "series": "batbachngat",
+      "channel": "boss",
+      "epNum": 15,
+      "ep": "Tập 15",
+      "title": "Vì sao cứ ăn cay là đau bụng",
+      "duration": "00:34",
+      "views": 304,
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1713849410348827/"
+    },
+    {
+      "series": "codai",
+      "channel": "xechill",
+      "epNum": 1,
+      "ep": "Tập 01",
+      "title": "Bí mật Hoàng đế ban Họ và Quý tộc đổi Họ trốn truy nã",
+      "duration": "00:26",
+      "views": 243,
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1683705793231309/"
+    },
+    {
+      "series": "traanhitrung",
+      "channel": "goctro",
+      "epNum": 15,
+      "ep": "Tập 15",
+      "title": "Nói sự thật làm tổn thương bạn cùng lớp",
+      "duration": "00:23",
+      "views": 301,
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/29382696108023651/"
+    },
+    {
+      "series": "cauca",
+      "channel": "nhu",
+      "epNum": 16,
+      "ep": "Tập 16",
+      "title": "Tổng tài đi guốc gãy hộ bạn gái",
+      "duration": "00:25",
+      "views": 263,
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1499009125006573/"
+    },
+    {
+      "series": "giaima",
+      "channel": "goccay",
+      "epNum": 3,
+      "ep": "Tập 03",
+      "title": "Vì sao xì hơi to không thối, xì ngầm lại thối",
+      "duration": "00:34",
+      "views": 1018,
+      "status": "published",
+      "isNew": true,
+      "fbUrl": "https://www.facebook.com/reel/1142407111966128/"
+    },
+    {
       "series": "latkeo",
       "channel": "xechill",
       "epNum": 3,
       "ep": "Tập 03",
       "title": "Cả nhà nghe lén tiếng lòng ác nữ",
       "duration": "00:33",
-      "views": 54,
+      "views": 120,
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/2253063088924097/"
     },
     {
@@ -265,9 +385,9 @@ window.SITE_CONFIG = {
       "ep": "Tập 14",
       "title": "Thánh nhắc cô giao bài tập — Cô giáo đã quên cả tiết học lẫn bài tập về nhà mà vẫn có đứa giơ tay nhắc, thời đi học lớp bạn có nhân vật này không?",
       "duration": "00:26",
-      "views": 172,
+      "views": 229,
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/4573834779539592/"
     },
     {
@@ -277,9 +397,9 @@ window.SITE_CONFIG = {
       "ep": "Tập 04",
       "title": "Hai người trên sofa là ai — Đang đứng ngay trong nhà mà mẹ gọi hỏi sao chưa về, mở ảnh mẹ gửi xong bạn sẽ chạy ra cửa hay trốn vào phòng?",
       "duration": "00:30",
-      "views": 266,
+      "views": 647,
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1195132369637322/"
     },
     {
@@ -289,9 +409,9 @@ window.SITE_CONFIG = {
       "ep": "Tập 15",
       "title": "Cách giảm cân không tốn giọt mồ hôi",
       "duration": "00:20",
-      "views": 182,
+      "views": 804,
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1494185272649013/"
     },
     {
@@ -301,9 +421,9 @@ window.SITE_CONFIG = {
       "ep": "Tập 14",
       "title": "Hải sản tự ăn não chính mình",
       "duration": "00:31",
-      "views": 267,
+      "views": 773,
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1854915689083059/"
     },
     {
@@ -313,9 +433,9 @@ window.SITE_CONFIG = {
       "ep": "Tập 13",
       "title": "Cuộc hẹn trong chảo — Nhìn đĩa xào hẹ này, bạn đoán mấy miếng màu cam là gì?",
       "duration": "00:33",
-      "views": 1171,
+      "views": 1174,
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1461001952846752/"
     },
     {
@@ -327,7 +447,7 @@ window.SITE_CONFIG = {
       "duration": "00:30",
       "views": 74,
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1151859270880988/"
     },
     {
@@ -337,9 +457,9 @@ window.SITE_CONFIG = {
       "ep": "Tập 13",
       "title": "Cô đứng sau lưng từ chữ nào vậy cả lớp?",
       "duration": "00:18",
-      "views": 225,
+      "views": 226,
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1128837016628161/"
     },
     {
@@ -349,9 +469,9 @@ window.SITE_CONFIG = {
       "ep": "Tập 14",
       "title": "Một người vẽ lại tuổi thơ, một người in hẳn chuyện tình thành sách. Hỏa Hỏa chọn ai?",
       "duration": "00:15",
-      "views": 381,
+      "views": 383,
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1202128038909559/"
     },
     {
@@ -361,9 +481,9 @@ window.SITE_CONFIG = {
       "ep": "Tập 03",
       "title": "Đừng mở cửa — Đêm qua cô ấy không mở cửa. Sáng nay chỉ một cuộc gọi giao hàng đã khiến cô quên mất lời cảnh báo.",
       "duration": "00:50",
-      "views": 229,
+      "views": 231,
       "status": "published",
-      "isNew": true,
+      "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1197535022614481/"
     },
     {
@@ -385,7 +505,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 12",
       "title": "Nếu là bác bảo vệ, bạn có mở cổng không?",
       "duration": "00:33",
-      "views": 225,
+      "views": 226,
       "status": "published",
       "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/2284012979189790/"
@@ -397,7 +517,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 13",
       "title": "Một người bơi ra lấy cờ, một người gọi luôn cả tàu. Hỏa Hỏa chọn ai?",
       "duration": "00:16",
-      "views": 590,
+      "views": 592,
       "status": "published",
       "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1161277130063668/"
@@ -433,7 +553,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 11",
       "title": "Lớp bạn có đứa bịa tiếng Anh tỉnh bơ như này không?",
       "duration": "00:18",
-      "views": 172,
+      "views": 173,
       "status": "published",
       "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1789606969320486/"
@@ -445,7 +565,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 12",
       "title": "Bị gài ngay giữa buổi họp lớp, bạn sẽ cãi lại hay đứng dậy về?",
       "duration": "00:46",
-      "views": 303,
+      "views": 304,
       "status": "published",
       "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1452360510217281/"
@@ -493,7 +613,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 10",
       "title": "Đứa bạn ngồi bàn bên soi từ bước đi vệ sinh tới tiền trà sữa trong túi thế này thì trốn sao nổi 😂",
       "duration": "01:07",
-      "views": 250,
+      "views": 251,
       "status": "published",
       "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1858242398828543/"
@@ -505,7 +625,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 11",
       "title": "Tưởng gài bạn gái sếp tăng ca là giành được tổng tài, ai dè bị vả mặt trước cả công ty luôn 😂💅",
       "duration": "01:45",
-      "views": 239,
+      "views": 241,
       "status": "published",
       "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1920863559074694/"
@@ -637,7 +757,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 08",
       "title": "Đang thả thính lãng mạn dưới trăng thì bị hội bạn thân nhảy vào phá đám cực gắt!",
       "duration": "00:39",
-      "views": 215,
+      "views": 216,
       "status": "published",
       "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1788617475559779/"
@@ -1185,10 +1305,10 @@ window.SITE_CONFIG = {
     {
       "series": "giaima",
       "channel": "goccay",
-      "epNum": 3,
-      "ep": "Tập 03",
-      "title": "Vì sao xì hơi to không thối, xì ngầm lại thối",
-      "duration": "00:34",
+      "epNum": 5,
+      "ep": "Tập 05",
+      "title": "Các nhà khoa học rút vòi muỗi cái làm kim máy in 3D nội tạng rẻ gấp 100 lần",
+      "duration": "00:43",
       "views": 0,
       "status": "scheduled",
       "isNew": false,
@@ -1197,10 +1317,10 @@ window.SITE_CONFIG = {
     {
       "series": "cauca",
       "channel": "nhu",
-      "epNum": 16,
-      "ep": "Tập 16",
-      "title": "Tổng tài đi guốc gãy hộ bạn gái",
-      "duration": "00:25",
+      "epNum": 18,
+      "ep": "Tập 18",
+      "title": "Cẩu Ca đứng hóng tai nạn làm bạn gái khóc sưng mắt tưởng gãy xương cấp cứu",
+      "duration": "00:26",
       "views": 0,
       "status": "scheduled",
       "isNew": false,
@@ -1209,22 +1329,22 @@ window.SITE_CONFIG = {
     {
       "series": "traanhitrung",
       "channel": "goctro",
-      "epNum": 15,
-      "ep": "Tập 15",
-      "title": "Nói sự thật làm tổn thương bạn cùng lớp",
-      "duration": "00:23",
+      "epNum": 17,
+      "ep": "Tập 17",
+      "title": "Ông bố kiểm tra từ vựng tiếng Anh phát âm kiểu Việt hóa làm con trai cạn lời",
+      "duration": "00:37",
       "views": 0,
       "status": "scheduled",
       "isNew": false,
       "fbUrl": "https://www.facebook.com/1496557503546625"
     },
     {
-      "series": "codai",
+      "series": "latkeo",
       "channel": "xechill",
-      "epNum": 1,
-      "ep": "Tập 01",
-      "title": "Bí mật Hoàng đế ban Họ và Quý tộc đổi Họ trốn truy nã",
-      "duration": "00:26",
+      "epNum": 5,
+      "ep": "Tập 05",
+      "title": "Vì sao người xưa gọi đãi tiệc là Chủ Đông, hết tiền là Hít gió Tây Bắc, mua đồ là Mua Đông Tây",
+      "duration": "00:28",
       "views": 0,
       "status": "scheduled",
       "isNew": false,
@@ -1233,10 +1353,10 @@ window.SITE_CONFIG = {
     {
       "series": "batbachngat",
       "channel": "boss",
-      "epNum": 15,
-      "ep": "Tập 15",
-      "title": "Vì sao cứ ăn cay là đau bụng",
-      "duration": "00:34",
+      "epNum": 17,
+      "ep": "Tập 17",
+      "title": "Cá đao khổng lồ bị vua chúa chặt mõm làm kiếm tới mức tự tiến hóa sinh con một mình",
+      "duration": "00:42",
       "views": 0,
       "status": "scheduled",
       "isNew": false,
