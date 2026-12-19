@@ -1,13 +1,13 @@
 // =========================================================================
 // VŨ TRỤ PHIM TÀU — TỰ ĐỘNG ĐỒNG BỘ TỪ 5 PAGE FACEBOOK (sync_universe_lp.py)
-// Updated: 19/12/2026 10:37 GMT+7
+// Updated: 19/12/2026 12:49 GMT+7
 // =========================================================================
 
 window.SITE_CONFIG = {
   "brandName": "Vũ Trụ Phim Tàu",
   "tagline": "Kho hoạt hình Trung Quốc lồng tiếng tuyển chọn — Cập nhật tập mới & Phần 2 mỗi tối!",
   "lpUrl": "https://tiemphimgoccay.vercel.app",
-  "updatedAt": "19/12/2026 10:37 GMT+7",
+  "updatedAt": "19/12/2026 12:49 GMT+7",
   "series": [
     {
       "id": "batbachngat",
@@ -253,7 +253,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 17",
       "title": "Cá đao khổng lồ bị vua chúa chặt mõm làm kiếm tới mức tự tiến hóa sinh con một mình",
       "duration": "00:42",
-      "views": 512,
+      "views": 829,
       "status": "published",
       "isNew": true,
       "fbUrl": "https://www.facebook.com/reel/4498903203587847/"
@@ -265,7 +265,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 03",
       "title": "Vì sao người xưa gọi đãi tiệc là Chủ Đông, hết tiền là Hít gió Tây Bắc, mua đồ là Mua Đông Tây",
       "duration": "00:28",
-      "views": 210,
+      "views": 211,
       "status": "published",
       "isNew": true,
       "fbUrl": "https://www.facebook.com/reel/1880100680001898/"
@@ -277,7 +277,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 17",
       "title": "Ông bố kiểm tra từ vựng tiếng Anh phát âm kiểu Việt hóa làm con trai cạn lời",
       "duration": "00:37",
-      "views": 48,
+      "views": 49,
       "status": "published",
       "isNew": true,
       "fbUrl": "https://www.facebook.com/reel/1513465254045311/"
@@ -289,7 +289,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 18",
       "title": "Cẩu Ca đứng hóng tai nạn làm bạn gái khóc sưng mắt tưởng gãy xương cấp cứu",
       "duration": "00:26",
-      "views": 276,
+      "views": 280,
       "status": "published",
       "isNew": true,
       "fbUrl": "https://www.facebook.com/reel/1210959668283566/"
@@ -301,7 +301,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 05",
       "title": "Các nhà khoa học rút vòi muỗi cái làm kim máy in 3D nội tạng rẻ gấp 100 lần",
       "duration": "00:43",
-      "views": 1365,
+      "views": 1375,
       "status": "published",
       "isNew": true,
       "fbUrl": "https://www.facebook.com/reel/1694401255695149/"
@@ -337,7 +337,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 16",
       "title": "Những câu nói bất hủ của giáo viên khiến học sinh muốn xỉu",
       "duration": "00:28",
-      "views": 547,
+      "views": 548,
       "status": "published",
       "isNew": true,
       "fbUrl": "https://www.facebook.com/reel/1161600083436503/"
@@ -421,7 +421,7 @@ window.SITE_CONFIG = {
       "ep": "Tập 03",
       "title": "Vì sao xì hơi to không thối, xì ngầm lại thối",
       "duration": "00:34",
-      "views": 1022,
+      "views": 1023,
       "status": "published",
       "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1142407111966128/"
@@ -1361,6 +1361,66 @@ window.SITE_CONFIG = {
       "status": "published",
       "isNew": false,
       "fbUrl": "https://www.facebook.com/reel/1421232163133137/"
+    },
+    {
+      "series": "giaima",
+      "channel": "goccay",
+      "epNum": 6,
+      "ep": "Tập 06",
+      "title": "Thảm họa 23 triệu con bò ở Úc khiến cả lục địa phải chi tiền triệu mời bọ hung Châu Á sang dọn dẹp",
+      "duration": "00:56",
+      "views": 0,
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/tiemphimgoccay55/"
+    },
+    {
+      "series": "cauca",
+      "channel": "nhu",
+      "epNum": 19,
+      "ep": "Tập 19",
+      "title": "Đi tàu lượn 108 vòng nôn ra cầu vồng, Cẩu Ca vẫn bách phát bách trúng ẵm sạch gấu bông cho bạn gái",
+      "duration": "00:37",
+      "views": 0,
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/683605718170621"
+    },
+    {
+      "series": "traanhitrung",
+      "channel": "goctro",
+      "epNum": 18,
+      "ep": "Tập 18",
+      "title": "Màn phản biện đi vào lòng đất của cậu học trò khi bị cô giáo nghi ngờ quay cóp bài thi",
+      "duration": "00:25",
+      "views": 0,
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1496557503546625"
+    },
+    {
+      "series": "codai",
+      "channel": "xechill",
+      "epNum": 4,
+      "ep": "Tập 04",
+      "title": "Thực đơn Bát Trân chấn động của Hoàng đế cổ đại khiến dân ăn nhậu thời nay nghe xong toát mồ hôi",
+      "duration": "00:42",
+      "views": 0,
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1528202947041414"
+    },
+    {
+      "series": "batbachngat",
+      "channel": "boss",
+      "epNum": 18,
+      "ep": "Tập 18",
+      "title": "Cá Đế Giày tiến hóa giác hút trên đỉnh đầu chuyên bám bụng cá mập đi xe ôm miễn phí khắp đại dương",
+      "duration": "00:51",
+      "views": 0,
+      "status": "scheduled",
+      "isNew": false,
+      "fbUrl": "https://www.facebook.com/1521645491023003"
     }
   ]
 };
